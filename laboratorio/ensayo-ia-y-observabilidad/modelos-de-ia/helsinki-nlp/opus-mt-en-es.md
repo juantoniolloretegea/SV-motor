@@ -2,6 +2,8 @@
 
 14 de octubre de 2026.
 
+Revisión editorial del 30/11/2026. Se conservan las mediciones y conclusiones del ensayo; la [edición anterior](https://github.com/juantoniolloretegea/SV-motor/blob/da7ad37182955739857107c0126cf4bf28d1beec/laboratorio/ensayo-ia-y-observabilidad/modelos-de-ia/helsinki-nlp/opus-mt-en-es.md) mantiene su identidad.
+
 ## Resultado y alcance
 
 El **Selector del Árbitro - Director CPU/GPU/TPU/NPU** ha dirigido la ejecución del traductor Helsinki-NLP/opus-mt-en-es a CPU o TPU conforme a la solicitud. La serie final comprende **22 traducciones, seis decisiones ejecutadas y dos rechazos lógicos por TPU declarada no disponible**. El cotejo numérico y la atribución de las trazas son conformes para los dos casos fijados.
@@ -66,13 +68,11 @@ La primera serie completa midió sólo la generación y seleccionó TPU. Su resu
 - [Inventario de archivos de entrega y SHA-256](evidencias/contraste-cpu-tpu-20261014/ARCHIVOS-ENTREGA.json).
 - [Descarga de originales, ejecutables y fuentes fijadas](https://github.com/juantoniolloretegea/SV-motor/releases/tag/helsinki-cpu-tpu-20261014).
 
-Los archivos se recuperaron y cotejaron antes de retirar el recurso temporal y su solicitud. La ausencia de ambos se comprobó mediante la API de Google. El importe atribuible sigue pendiente de conciliación; tiempo observado y tiempo facturado son magnitudes distintas.
-
 ## Antecedentes y límites de interpretación
 
 Las [trece entradas](evidencias/ENTRADAS-CPU-ANTERIORES.jsonl), [sus salidas](evidencias/SALIDAS-CPU-ANTERIORES.jsonl) y [sus mediciones](evidencias/MEDICIONES-ANTERIORES.json) permanecen intactas: 239 tokens de entrada, 270 de salida, 10 127 ms de generación, 2 179 ms de carga y 676 488 KiB de memoria máxima. Pertenecen a otra ejecución y no se suman a los tiempos del contraste CPU/TPU.
 
-Persisten las limitaciones lingüísticas del modelo. El contraste acredita selección y ejecución del perfil experimental, no aptitud clínica, cobertura documental general ni disponibilidad productiva del nodo 1. El gestor y el libro de bases no se modifican. Las traducciones documentales facilitan la lectura; los modelos evaluados reciben los originales conforme a las reglas del sistema.
+Persisten las limitaciones lingüísticas del modelo. El contraste acredita selección y ejecución del perfil experimental, no aptitud clínica, cobertura documental general ni disponibilidad productiva del nodo 1. Las traducciones documentales facilitan la lectura; los modelos evaluados reciben los originales conforme a las reglas del sistema.
 
 [MANIFIESTO.json](MANIFIESTO.json) identifica esta edición. Modelo, código y dependencias conservan sus licencias respectivas; la licencia documental no reemplaza las de terceros.
 

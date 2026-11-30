@@ -2,6 +2,8 @@
 
 **Ensayo del 14 de octubre de 2026 · Kaggle · CPU Intel Xeon y GPU NVIDIA Tesla T4.**
 
+Revisión editorial del 30/11/2026. Se conservan las mediciones y conclusiones del ensayo; la [edición anterior](https://github.com/juantoniolloretegea/SV-motor/blob/da7ad37182955739857107c0126cf4bf28d1beec/laboratorio/ensayo-ia-y-observabilidad/modelos-de-ia/qwen/qwen3-8b-cuantizacion-q4_k_m-gguf/sv-contraste-qwen-cpu-gpu-rust-20261014.md) mantiene su identidad.
+
 **Actualización:** [generación real con ocho solicitudes gobernadas por el Árbitro - Director](#generación-gobernada-por-el-árbitro---director-ampliación-del-14-de-octubre). Los resultados de la conexión inicial se conservan a continuación con su alcance propio.
 
 ## Conexión inicial: resultado y finalidad
@@ -197,6 +199,6 @@ El archivo íntegro mide **124 890 719 bytes** y tiene SHA-256 `e7ef5213898a8792
 
 Se conservan la [verificación Rust](evidencias/gobierno-20261014/VERIFICACION-RUST.json), la [auditoría GPU](evidencias/gobierno-20261014/AUDITORIA-GPU.json) y el [manifiesto de esta ampliación](MANIFIESTO-GOBIERNO.json). El manifiesto histórico corresponde a la revisión anterior y no identifica el contenido ampliado de este informe.
 
-El resultado acredita el recorrido experimental completo para este perfil. Ocho solicitudes de la misma entrada no son ocho casos científicos independientes ni una prueba de estrés prolongada. No se han probado concurrencia, migración de contexto, fallo físico, todas las cargas posibles, TPU o NPU. El nodo 1 y la instalación productiva general del Árbitro siguen sin validación por este ensayo. El libro de bases no se modifica con esta ampliación.
+El resultado acredita el recorrido experimental completo para este perfil. Ocho solicitudes de la misma entrada no son ocho casos científicos independientes ni una prueba de estrés prolongada. No se han probado concurrencia, migración de contexto, fallo físico, todas las cargas posibles, TPU o NPU. El nodo 1 y la instalación productiva general del Árbitro siguen sin validación por este ensayo.
 
 © 2026 Juan Antonio Lloret Egea. Algunos derechos reservados. | ORCID: 0000-0002-6634-3351 | Instituto Tecnológico Virtual de la Inteligencia Artificial para el Español™ (ITVIA) | IA eñ™ – La Biblia de la IA™ | ISSN 2695-6411 | Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0).

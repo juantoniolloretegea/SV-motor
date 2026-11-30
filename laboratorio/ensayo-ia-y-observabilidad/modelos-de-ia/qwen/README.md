@@ -1,8 +1,16 @@
 # Qwen
 
-**Índice de modelos · actualización de Qwen3.5: 6 de octubre de 2026.**
+**Índice de configuraciones · revisión documental: 30 de noviembre de 2026.**
 
 Esta carpeta reúne configuraciones experimentales de Qwen dentro del [ensayo de inteligencia artificial y observabilidad](../../README.md). Cada modelo conserva identidad, realización, evidencias y dictamen propios. Los resultados de una configuración no se transfieren a otra variante ni a la familia completa.
+
+## Carga instrumental para contraste de hardware
+
+[Qwen3-8B Q4_K_M: contraste CPU/GPU del 14/10/2026](qwen3-8b-cuantizacion-q4_k_m-gguf/sv-contraste-qwen-cpu-gpu-rust-20261014.md) conserva la realización Rust, la selección de recursos, la generación gobernada y sus mediciones. Su objeto es comprobar el recorrido de cálculo y el hardware; no constituye un examen de aptitud del modelo ni recibe los resultados de otras configuraciones Qwen.
+
+## Antecedentes experimentales
+
+La tabla siguiente conserva sus cortes originales del 30/09 y 06/10/2026. Los resultados documentados posteriormente de Instruct y Thinking se consultan en el [catálogo general, edición 26 del 22/10/2026](https://github.com/juantoniolloretegea/SV-motor/blob/23abb78f847218a074dd4d0015e6de943de4c42d/laboratorio/ensayo-ia-y-observabilidad/modelos-de-ia/README.md#configuraciones-anteriores) y en los expedientes allí enlazados. Esos cortes históricos no se presentan como estado actual de ejecución.
 
 | Configuración | Evidencia disponible y estado | Documentación |
 |---|---|---|
@@ -24,3 +32,4 @@ Se conservan las carpetas y los antecedentes históricos. [Índice anterior](htt
 
 La instancia y su disco exclusivo están retirados, con desaparición cotejada. Conservación estructural conforme; arranque restaurado no ensayado. Véase el [acta posterior](https://github.com/juantoniolloretegea/SV-motor/blob/main/laboratorio/ensayo-ia-y-observabilidad/modelos-de-ia/qwen/qwen3.5-122b-a10b-q8-0/seguimiento/cierre-20261006/ACTA-RETIRADA.md). Los cortes anteriores conservan su fecha y alcance.
 
+© 2026 Juan Antonio Lloret Egea. Algunos derechos reservados. | ORCID: 0000-0002-6634-3351 | Instituto Tecnológico Virtual de la Inteligencia Artificial para el Español™ (ITVIA) | IA eñ™ – La Biblia de la IA™ | ISSN 2695-6411 | Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0).
