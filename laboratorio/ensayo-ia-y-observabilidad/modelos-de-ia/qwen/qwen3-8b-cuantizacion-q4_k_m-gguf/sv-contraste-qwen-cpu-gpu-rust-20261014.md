@@ -119,7 +119,7 @@ Durante la solicitud CPU, el proceso acumuló **29,950 s de CPU**; durante la so
 
 El máximo muestreado de memoria residente del proceso fue **12 267 368 448 bytes**. La potencia, energía, ocupación y memoria de tarjeta se conservan como medidas globales del dispositivo: no se atribuyen íntegramente a la solicitud. No se declara medición exclusiva de energía del proceso.
 
-El contraste es breve y controlado. Incluye repetición de carga y obligación de utilizar el dispositivo decidido, pero **no es una prueba de saturación prolongada, concurrencia, agotamiento de memoria ni estabilidad durante horas**. El alcance de una prueba de estrés adicional debe definirse y ejecutarse antes de atribuirle esos resultados. La sesión Kaggle quedó detenida tras recuperar y cotejar el archivo de la conexión.
+El contraste es breve y controlado. Incluye repetición de carga y obligación de utilizar el dispositivo decidido, pero **no es una prueba de saturación prolongada, concurrencia, agotamiento de memoria ni estabilidad durante horas**. El alcance de una prueba de estrés adicional debe definirse y ejecutarse antes de atribuirle esos resultados.
 
 ## Evidencias conservadas
 
@@ -189,7 +189,7 @@ La telemetría conserva **473 muestras**, **346 con el proceso identificado en G
 
 Se superaron 24 comprobaciones Rust anteriores a la ejecución. En la sesión física se rechazaron tres solicitudes: entrada alterada, GPU obligatoria marcada como no disponible e identidad repetida. La indisponibilidad se introdujo en el inventario lógico para comprobar la política; no fue una desconexión física. Las pruebas locales comprobaron además vencimiento, devolución incompatible, fallo de conservación y cierre irreversible. No se produjeron inferencias en los controles negativos.
 
-El lector posterior se corrigió para recuperar exactamente los valores decimales antes de recalcular las huellas encadenadas, mediante `serde_json/float_roundtrip`. La corrección no altera el núcleo, el Selector, el ejecutable ensayado ni los archivos originales. El cotejo final verificó **376 archivos**, la cadena de registros y el orden admisión → selección → ejecución → devolución. La sesión quedó apagada después de recuperar y cotejar la identidad del archivo.
+El lector posterior se corrigió para recuperar exactamente los valores decimales antes de recalcular las huellas encadenadas, mediante `serde_json/float_roundtrip`. La corrección no altera el núcleo, el Selector, el ejecutable ensayado ni los archivos originales. El cotejo final verificó **376 archivos**, la cadena de registros y el orden admisión → selección → ejecución → devolución.
 
 ### Código y evidencias de esta ampliación
 
