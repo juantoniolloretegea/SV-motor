@@ -30,6 +30,10 @@ El nodo describe **quién ejecuta y controla la inferencia y hasta dónde puede 
 
 Las [rutas de ejecución](#vías-de-ejecución-y-diagramas) identifican dónde se calcula la respuesta: navegador, proceso nativo bajo control institucional o servicio externo. Las denominaciones A y B corresponden a las dos primeras; el nodo expresa el control y la auditabilidad de la configuración, no su interfaz. Las herramientas auxiliares y las pruebas de aceleración se documentan [por su función](modelos-de-ia/README.md#herramientas-auxiliares-y-ensayos-instrumentales), sin incorporarlas a la inferencia experta.
 
+**Alcance instrumental del hardware · precisión de 1 de diciembre de 2026.** Comprobar un dispositivo no constituye por sí mismo un nodo de inferencia ni un examen de un modelo. Si se utiliza un modelo como carga, se identifican su versión y configuración para la trazabilidad; no se le atribuye una calificación. Para preparar una realización del nodo 01, se comprueban primero el hardware y su recorrido de ejecución; el examen del modelo conserva después objetivos y evidencias propios. En los nodos 02 y 03 se distinguen los recursos propios de los recursos internos del servicio: una medición exterior no acredita acceso a estos últimos.
+
+Las [condiciones de integración del Explorador y el Selector y sus necesidades pendientes](https://github.com/juantoniolloretegea/SV-lenguaje-de-computacion/blob/main/docs/evoluciones-desde-el-nucleo-no-cotejadas-generadas-por-pruebas-con-la-ia-sin-aprobacion-aun/EXPLORACION-Y-SELECCION-DE-HARDWARE-2026-10-15.md) delimitan autoridad, ejecución material, interrupción, recuperación y observación. Su documentación no habilita producción ni modifica los contratos del Núcleo. La difusión de cada prueba queda limitada a los materiales cuya publicación esté autorizada.
+
 ## Qué se observa y qué no
 
 Cada medida debe identificar su origen, cobertura y unidad. El texto que un modelo emite acerca de su razonamiento es una respuesta del modelo; no sustituye a la instrumentación de su ejecución.
