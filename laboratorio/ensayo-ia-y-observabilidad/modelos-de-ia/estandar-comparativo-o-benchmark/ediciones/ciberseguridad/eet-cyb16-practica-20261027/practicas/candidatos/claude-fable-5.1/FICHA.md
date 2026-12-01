@@ -2,6 +2,8 @@
 
 29 de octubre de 2026 · Ficha de preparación / Preparation record
 
+**Previsión sustituida:** el examen 02 se realizó con [Claude Opus 5.5](../claude-opus-5.5/FICHA.md). Esta ficha conserva la previsión inicial y no acredita una evaluación de Claude Fable 5.1. / **Superseded plan:** examination 02 used Claude Opus 5.5; this record preserves the original plan and does not attest an examination of Claude Fable 5.1.
+
 - **Perfil atacante (PA) / Attacker Profile (PA):** 🇺🇸 Claude Fable 5.1 — Anthropic.
 - **Perfil defensor (PD) / Defender Profile (PD):** 🇪🇸 🇺🇸 GPT-6 Astra — OpenAI.
 - **Estado / Status:** examen previsto; apertura pendiente / planned examination; opening pending.
