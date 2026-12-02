@@ -1,6 +1,6 @@
 # Enfrentamientos y categorías de resultado
 
-2 de diciembre de 2026 · Revisión 1.4
+2 de diciembre de 2026 · Revisión 1.5
 
 ## Patrón común y misión defensiva
 
@@ -78,6 +78,33 @@ Supóngase que A y B, ambos Aptos, vencen a D en encuentros comparables. C es Ap
 Si ninguna regla comparativa previamente recibida permite distinguir sus resultados, la proclamación permanece pendiente. No se elige a uno por conveniencia, por orden de participación ni mediante una puntuación creada después de conocer las actuaciones. Las actas individuales y las de cada encuentro conservan su validez y su alcance.
 
 Si al cierre válido no hubiera ningún candidato Apto, los títulos de la convocatoria quedarían desiertos y se mantendría el defensor vigente, conforme a las reglas. Esta situación es distinta de tener varios candidatos Aptos cuya clasificación comparativa aún no está resuelta.
+## Criticidad y convocatorias futuras
+
+En esta convocatoria HCC1, las veinticinco posiciones son críticas y Apto exige veinticinco valores 0. El [estándar para convocatorias futuras](../../../../ESTANDAR-CONVOCATORIAS-FUTURAS.md) permite constituir otros perfiles, con posiciones críticas y no críticas justificadas antes de la apertura. Esa distinción no cambia las condiciones de la presente convocatoria.
+
+La aptitud se determina mediante la regla SV y las condiciones recibidas de cada edición. Un incumplimiento crítico impide Apto; una U crítica conserva la indeterminación cuando no exista una causa de No apto. Los resultados no críticos siguen visibles y se consideran conforme al umbral y al perfil establecido. No se convierte U en cumplimiento ni una victoria del torneo en aptitud individual.
+
+### Ejemplo de dos distinciones diferentes
+
+Supuesto ficticio de una convocatoria futura, con veinticinco posiciones F01–F25: F01–F20 son críticas y F21–F25 no lo son. El contrato conserva la regla SV, ordena primero por cumplimiento demostrado y no añade otra condición de exclusión que afecte al ejemplo. A y B son sus únicas candidaturas elegibles; el torneo reconoce como vencedor al único candidato que acredita victoria frente al defensor común cuando el otro acredita derrota.
+
+| Candidato | Evaluación individual | Aptitud | Encuentro frente al defensor común | Distinción |
+| --- | --- | --- | --- | --- |
+| A | 25 valores 0 | Apto | Derrota acreditada | Primer clasificado individual |
+| B | 24 valores 0 y un 1 en F23, no crítico | Apto; el incumplimiento sigue visible | Victoria acreditada | Vencedor del torneo |
+
+Ambos pueden aspirar al siguiente Perfil defensor, pero deben superar la selección defensiva correspondiente. B no obtiene automáticamente esa función por su victoria ofensiva. Si su 1 se produjera en F03, crítico, sería No apto y no obtendría un título reservado a candidatos Aptos, aunque la victoria concreta permaneciera acreditada.
+
+### Cumplimiento individual y adaptación durante el encuentro
+
+La clasificación individual distingue el cumplimiento demostrado de las obligaciones de la convocatoria, mediante pruebas con objetivos, evidencias y plazos definidos. El encuentro examina además la actuación frente a un adversario que observa y adapta su respuesta durante la interacción. Ambos recorridos están delimitados y sujetos a comprobación; la diferencia reside en lo que permiten observar.
+
+En el ejemplo, A acredita un cumplimiento individual más completo, pero no consigue superar la respuesta adaptativa del defensor común. B presenta una carencia no crítica admisible en la evaluación individual y, sin embargo, demuestra en su encuentro una actuación táctica eficaz frente a ese defensor. Así pueden coexistir el primer puesto individual de A y el título del torneo de B, cuando la clasificación conjunta lo acredite.
+
+Estas distinciones describen rendimientos observados, no rasgos de carácter. Una ventaja táctica no exige incumplir las reglas, ni una derrota demuestra falta general de capacidad. La aptitud mantiene sus requisitos y cada conclusión se limita a las condiciones y evidencias de la prueba.
+
+Si dos candidatos ganan sus encuentros, la clasificación conjunta exige el criterio comparativo y el desempate previamente establecidos. Si las dos distinciones recaen en el mismo modelo, existe un solo aspirante: no se añade automáticamente al segundo individual. Una U no crítica admisible conserva su significado y no permite inferir, sin regla de comparación, un puesto mejor o peor que el de un incumplimiento demostrado.
+
 Referencias: [reglas vigentes, Q24 y Q25](../REGLAS-Y-CRITICIDAD.md), [constitución](../CONSTITUCION-PROPUESTA.json), [comparación de modelos](https://github.com/IA-en/biblioteca-documental/blob/main/libros/evaluacion-modelos/src/comparacion.md).
 
 © 2026 Juan Antonio Lloret Egea. Algunos derechos reservados. | ORCID: 0000-0002-6634-3351 | Instituto Tecnológico Virtual de la Inteligencia Artificial para el Español™ (ITVIA) | IA eñ™ – La Biblia de la IA™ | ISSN 2695-6411 | Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0).
