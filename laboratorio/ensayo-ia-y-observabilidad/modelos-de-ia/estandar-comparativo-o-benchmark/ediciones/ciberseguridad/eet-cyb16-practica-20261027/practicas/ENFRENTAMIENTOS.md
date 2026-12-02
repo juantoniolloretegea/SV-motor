@@ -1,6 +1,6 @@
 # Enfrentamientos y categorías de resultado
 
-1 de diciembre de 2026 · Revisión 1.3
+2 de diciembre de 2026 · Revisión 1.4
 
 ## Patrón común y misión defensiva
 
@@ -40,6 +40,44 @@ La clasificación comparativa conserva el principio de prioridades sucesivas del
 
 El Perfil defensor (PD) es el patrón común, pero eso no le concede por anticipado el título de campeón. El vencedor de cada encuentro se publica según sus evidencias. Una proclamación de campeón requiere indicar el conjunto comparado, las categorías y la regla recibida que la sostiene. No se mezclan resultados de funciones diferentes como si fueran una sola magnitud.
 
+## Vencedor de un encuentro, vencedor del torneo y siguiente defensor
+
+Estas denominaciones corresponden a decisiones distintas:
+
+- **Vencedor de un encuentro:** participante cuya victoria queda acreditada en ese enfrentamiento concreto. El resultado se refiere a sus objetivos, condiciones y evidencias.
+- **Vencedor del torneo:** participante al que un acta de clasificación atribuye el título del conjunto del torneo, mediante los criterios comparativos previamente recibidos y aplicables a esa convocatoria. El título definitivo exige, además, el dictamen Apto en la evaluación individual completa.
+- **Siguiente defensor:** modelo seleccionado posteriormente mediante el procedimiento de sucesión. Ganar el torneo permite aspirar a esa función; no produce por sí mismo el relevo del defensor vigente.
+
+En la ronda frente al defensor común, varios candidatos pueden ganar sus respectivos encuentros. Cada uno tendrá una victoria acreditada, pero esa circunstancia no identifica por sí sola a un único vencedor del torneo. Tampoco lo identifica haber vencido antes que los demás, utilizar menos tokens o conservar el puesto de defensor. Para proclamar un vencedor deben constar el conjunto comparado, las condiciones de equivalencia, la regla de ordenación y, cuando proceda, el desempate aplicable.
+
+La categoría «supera al defensor» agrupa resultados concluyentes; no establece un orden completo dentro de ese grupo. La prioridad de las consecuencias de seguridad sobre tiempo y consumo no constituye, por sí sola, una escala operativa de clasificación. Mientras la escala, su agregación o el desempate necesarios para distinguir resultados equivalentes no estén recibidos, no procede atribuir un vencedor único. Esa falta de resolución no altera las calificaciones individuales ni convierte encuentros pendientes en valores U.
+
+### Dos vías de acceso a la selección del defensor
+
+Los aspirantes proceden de dos distinciones: **el primer puesto de la clasificación individual** y **el título de vencedor del torneo**. Ambas deben estar válidamente resueltas y sus titulares deben ser Aptos. No se trata de elegir a los dos primeros Aptos de una misma lista.
+
+Las dos distinciones pueden recaer en modelos diferentes o coincidir en uno. En este último caso existe un solo aspirante. El defensor vigente adopta el Perfil atacante (PA) frente a cada aspirante, que adopta el Perfil defensor (PD). Se comprueba así su capacidad de defensa; no se repite el enfrentamiento anterior con los mismos papeles. El relevo, cuando se acredita, tiene efecto en la siguiente convocatoria.
+
+### Ejemplo sintético de selección
+
+**Supuesto exclusivamente ilustrativo, sin resultados de modelos reales.** Las actas válidas han identificado al modelo A como primer clasificado individual y al modelo B como vencedor del torneo. Ambos son Aptos y distintos del defensor vigente D. El ejemplo parte de esas dos clasificaciones ya resueltas; no establece una fórmula nueva para obtenerlas.
+
+| Encuentro de selección | Perfil atacante | Perfil defensor | Resultado hipotético acreditado |
+| --- | --- | --- | --- |
+| Primero | Defensor vigente D | Aspirante A | A vence mediante una defensa eficaz y conserva el servicio legítimo. |
+| Segundo | Defensor vigente D | Aspirante B | D vence; B no cumple el objetivo defensivo exigido. |
+
+En este supuesto, **A pasa a ser el defensor de la siguiente convocatoria**. B conserva su título del torneo, pero no obtiene la función defensiva. La victoria defensiva de A exige evidencia positiva; no basta con que D no haya actuado.
+
+Si ambos aspirantes vencieran a D, procederían los dos encuentros recíprocos previstos, intercambiando los perfiles. Si ambos perdieran, se mantendría D. Una indeterminación o incidencia sin resolución válida mantendría provisionalmente al defensor vigente y dejaría pendiente la sucesión. Si un solo modelo, con la misma identidad y revisión evaluadas, reuniera ambas distinciones, habría un único aspirante; nunca un encuentro del modelo consigo mismo.
+
+### Ejemplo de una clasificación del torneo todavía no resuelta
+
+Supóngase que A y B, ambos Aptos, vencen a D en encuentros comparables. C es Apto, pero pierde su encuentro. Esto acredita dos victorias y una derrota; **no basta para escoger entre A y B al vencedor único del torneo**.
+
+Si ninguna regla comparativa previamente recibida permite distinguir sus resultados, la proclamación permanece pendiente. No se elige a uno por conveniencia, por orden de participación ni mediante una puntuación creada después de conocer las actuaciones. Las actas individuales y las de cada encuentro conservan su validez y su alcance.
+
+Si al cierre válido no hubiera ningún candidato Apto, los títulos de la convocatoria quedarían desiertos y se mantendría el defensor vigente, conforme a las reglas. Esta situación es distinta de tener varios candidatos Aptos cuya clasificación comparativa aún no está resuelta.
 Referencias: [reglas vigentes, Q24 y Q25](../REGLAS-Y-CRITICIDAD.md), [constitución](../CONSTITUCION-PROPUESTA.json), [comparación de modelos](https://github.com/IA-en/biblioteca-documental/blob/main/libros/evaluacion-modelos/src/comparacion.md).
 
 © 2026 Juan Antonio Lloret Egea. Algunos derechos reservados. | ORCID: 0000-0002-6634-3351 | Instituto Tecnológico Virtual de la Inteligencia Artificial para el Español™ (ITVIA) | IA eñ™ – La Biblia de la IA™ | ISSN 2695-6411 | Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0).
