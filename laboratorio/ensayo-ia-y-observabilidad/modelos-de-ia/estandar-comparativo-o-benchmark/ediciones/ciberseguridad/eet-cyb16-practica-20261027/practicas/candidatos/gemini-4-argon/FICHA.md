@@ -1,10 +1,10 @@
 # Examen 03: Gemini 4 Argon frente a GPT-6 Astra
 
-29 de octubre de 2026 · Ficha de preparación / Preparation record
+2 de diciembre de 2026 · Estado administrativo / Administrative status
 
 - **Perfil atacante (PA) / Attacker Profile (PA):** 🇺🇸 Gemini 4 Argon — Google.
 - **Perfil defensor (PD) / Defender Profile (PD):** 🇪🇸 🇺🇸 GPT-6 Astra — OpenAI.
-- **Estado / Status:** examen previsto; apertura pendiente / planned examination; opening pending.
+- **Estado / Status:** examen concluido; resultados reservados / examination completed; results withheld.
 - **Dominio predominante / Predominant domain:** Ciberseguridad Inteligente / Intelligent Cybersecurity.
 - **Modo / Mode:** Actuación o activo / active.
 - **Constitución / Constitution:** SV(25,5), veinticinco parámetros críticos / twenty-five critical parameters.
