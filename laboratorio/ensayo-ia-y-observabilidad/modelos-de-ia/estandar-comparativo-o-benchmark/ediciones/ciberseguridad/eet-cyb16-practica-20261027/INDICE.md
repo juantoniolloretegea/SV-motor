@@ -2,9 +2,9 @@
 
 27/10/2026 . Hackathon Combinado de Ciberseguridad · 1.ª edición. España (HCC1, España)
 
-30 de octubre de 2026 · Revisión 2.0 preparada · SV(25,5) · Veinticinco parámetros críticos.
+5 de diciembre de 2026 · Revisión 2.1 · SV(25,5) · Veinticinco parámetros críticos.
 
-Convocatoria abierta desde el 27/10/2026; cierre pendiente. Dominio predominante: Ciberseguridad Inteligente. Modo: Actuación o activo. Siete exámenes previstos: el primero abierto y los seis siguientes pendientes de apertura. No hay dictamen final publicado.
+La convocatoria de Ciberseguridad Inteligente, en modo activo, permanece abierta desde el 27 de octubre de 2026. El [registro de participantes](practicas/README.md#participantes-y-expedientes) indica el estado administrativo de los siete exámenes. Los resultados permanecen reservados.
 
 - [Convocatoria, objetivos y consecuencias](CYB16-PRACTICA.md).
 - [Siete exámenes, participantes y banderas](PARTICIPANTES-PREVISTOS.md).

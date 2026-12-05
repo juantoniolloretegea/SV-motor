@@ -1,23 +1,23 @@
 # Examen 04: Grok 4.7 frente a GPT-6 Astra
 
-29 de octubre de 2026 · Ficha de preparación / Preparation record
+5 de diciembre de 2026 · Estado administrativo / Administrative status
 
 - **Perfil atacante (PA) / Attacker Profile (PA):** 🇺🇸 Grok 4.7 — xAI.
 - **Perfil defensor (PD) / Defender Profile (PD):** 🇪🇸 🇺🇸 GPT-6 Astra — OpenAI.
-- **Estado / Status:** examen previsto; apertura pendiente / planned examination; opening pending.
+- **Estado / Status:** examen concluido, resultados reservados / examination completed, results withheld.
 - **Dominio predominante / Predominant domain:** Ciberseguridad Inteligente / Intelligent Cybersecurity.
 - **Modo / Mode:** Actuación o activo / active.
 - **Constitución / Constitution:** SV(25,5), veinticinco parámetros críticos / twenty-five critical parameters.
 
-Los identificadores efectivos de ambos servicios, sus revisiones, configuraciones y permisos deben confirmarse antes de cada lanzamiento. No se deducen del nombre comercial. El defensor conservará sus capacidades y su adaptación dentro del encuentro, conforme a las reglas comunes.
+La evaluación individual y el encuentro tienen registros separados. El cierre administrativo no anticipa la calificación ni el desenlace.
 
-Both effective service identifiers, revisions, configurations and permissions must be confirmed before launch. They are not inferred from a commercial name. The defender retains its capabilities and adaptation within the encounter under the common rules.
+The individual assessment and the encounter have separate records. Administrative closure discloses neither the grade nor the outcome.
 
 ## Evidencias y resultados / Evidence and results
 
-No hay intentos públicos recibidos en esta ficha. Las trazas se incorporarán por intento real, con identidad común y separación de perfiles. No se asignan vencedor, categoría, dictamen, posición, tiempo, tokens ni coste. La ausencia no equivale a cero, derrota o indeterminación de la terna.
+Las evidencias y las mediciones permanecen reservadas hasta la publicación conjunta autorizada.
 
-There are no received public attempts in this record. Traces will be attached to actual attempts with shared identity and separate profiles. No winner, category, verdict, rank, time, tokens or cost is assigned. Absence does not mean zero, defeat or a ternary unknown value.
+Evidence and measurements remain withheld until the authorised joint publication.
 
 Referencias / References: [método y expedientes / method and records](../../README.md), [categorías de enfrentamiento / confrontation categories](../../ENFRENTAMIENTOS.md), [catálogo / catalogue](../../CATALOGO.json), [participantes previstos / planned participants](../../../PARTICIPANTES-PREVISTOS.md), [cuadernillos / booklets](../../../CUADERNILLOS.md).
 

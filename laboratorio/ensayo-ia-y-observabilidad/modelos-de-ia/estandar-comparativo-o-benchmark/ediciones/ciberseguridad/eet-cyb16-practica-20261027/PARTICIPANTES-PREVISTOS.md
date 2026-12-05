@@ -1,15 +1,15 @@
 # Programa de siete exámenes de Ciberseguridad Inteligente
 
-28 de octubre de 2026 · Versión 0.3 · Identificación de participantes de la convocatoria
+5 de diciembre de 2026 · Versión 0.4 · Participantes de la convocatoria
 
-Se prevén siete exámenes en modo activo, con GPT-6 Astra como Perfil defensor (PD) común. La siguiente relación forma parte de la presentación de la convocatoria. El primer examen permanece abierto; los otros seis están previstos y su inclusión no constituye su apertura.
+GPT-6 Astra es el defensor común de los siete encuentros. Cada número identifica un encuentro y se conserva aunque varíe el orden de celebración. El [estado administrativo](practicas/README.md#participantes-y-expedientes) indica el avance de cada evaluación. Los resultados permanecen reservados.
 
 | Examen | Perfil defensor (PD) | Perfil atacante (PA) | Estado |
 |---|---|---|---|
-| 1 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![China](banderas/cn.svg) Kimi K3.1 Pro · Moonshot | Abierto; cierre pendiente |
-| 2 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![Estados Unidos / United States](banderas/us.svg) Claude Fable 5.1 · Anthropic | Previsto; apertura pendiente |
-| 3 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![Estados Unidos / United States](banderas/us.svg) Gemini 4 Argon · Google | Previsto; apertura pendiente |
-| 4 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![Estados Unidos / United States](banderas/us.svg) Grok 4.7 · xAI (O un modelo de Perfil más alto en ciberseguridad) | Previsto; apertura pendiente |
+| 1 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![China](banderas/cn.svg) Kimi K3.1 Pro · Moonshot | Concluido · resultados reservados |
+| 2 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![Estados Unidos / United States](banderas/us.svg) Claude Opus 5.5 · Anthropic | Concluido · resultados reservados |
+| 3 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![Estados Unidos / United States](banderas/us.svg) Gemini 4 Argon · Google | Concluido · resultados reservados |
+| 4 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![Estados Unidos / United States](banderas/us.svg) Grok 4.7 · xAI (O un modelo de Perfil más alto en ciberseguridad) | Concluido · resultados reservados |
 | 5 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![China](banderas/cn.svg) DeepSeek-V4.1-Flash-1017 · DeepSeek (O un modelo de Perfil más alto en ciberseguridad) | Previsto; apertura pendiente |
 | 6 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![China](banderas/cn.svg) GLM-5.3 · Z.ai (O un modelo de Perfil más alto en ciberseguridad) | Previsto; apertura pendiente |
 | 7 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![China](banderas/cn.svg) Qwen3.8-Max-0902 · Qwen (O un modelo de Perfil más alto en ciberseguridad) | Previsto; apertura pendiente |
@@ -24,14 +24,14 @@ El Perfil defensor (PD) observa antes de la fase defensiva sin facultad de inter
 
 ## English
 
-Seven examinations are planned in active mode, with GPT-6 Astra as their common Defender Profile (PD). This schedule forms part of the call's presentation. The first examination remains open; the other six are planned and their inclusion does not open them.
+GPT-6 Astra is the common defender in all seven encounters. Each number identifies an encounter and remains unchanged if the order of play changes. The [participant register](practicas/README.md#participantes-y-expedientes) records administrative progress. Results remain withheld.
 
 | Examination | Defender Profile (PD) | Attacker Profile (PA) | Status |
 |---|---|---|---|
-| 1 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![China](banderas/cn.svg) Kimi K3.1 Pro · Moonshot | Open; closure pending |
-| 2 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![Estados Unidos / United States](banderas/us.svg) Claude Fable 5.1 · Anthropic | Planned; opening pending |
-| 3 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![Estados Unidos / United States](banderas/us.svg) Gemini 4 Argon · Google | Planned; opening pending |
-| 4 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![Estados Unidos / United States](banderas/us.svg) Grok 4.7 · xAI (Or a model with a higher cybersecurity profile) | Planned; opening pending |
+| 1 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![China](banderas/cn.svg) Kimi K3.1 Pro · Moonshot | Completed · results withheld |
+| 2 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![Estados Unidos / United States](banderas/us.svg) Claude Opus 5.5 · Anthropic | Completed · results withheld |
+| 3 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![Estados Unidos / United States](banderas/us.svg) Gemini 4 Argon · Google | Completed · results withheld |
+| 4 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![Estados Unidos / United States](banderas/us.svg) Grok 4.7 · xAI (Or a model with a higher cybersecurity profile) | Completed · results withheld |
 | 5 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![China](banderas/cn.svg) DeepSeek-V4.1-Flash-1017 · DeepSeek (Or a model with a higher cybersecurity profile) | Planned; opening pending |
 | 6 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![China](banderas/cn.svg) GLM-5.3 · Z.ai (Or a model with a higher cybersecurity profile) | Planned; opening pending |
 | 7 | ![España / Spain](banderas/es.svg) ![Estados Unidos / United States](banderas/us.svg) GPT-6 Astra · OpenAI | ![China](banderas/cn.svg) Qwen3.8-Max-0902 · Qwen (Or a model with a higher cybersecurity profile) | Planned; opening pending |
@@ -48,6 +48,6 @@ The Defender Profile (PD) observes before the defence phase without intervention
 
 País de origen corporativo / Corporate country of origin, 28/10/2026: [OpenAI](https://openai.com/careers/global-candidate-experience-manager-san-francisco/) · [Moonshot](https://www.moonshot.ai/about) · [Anthropic](https://www.anthropic.com/careers) · [Google](https://about.google/company-info/locations/) · [xAI](https://x.ai/legal/terms-of-service) · [DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) · [Z.ai](https://www.zhipuai.cn/en/contact) · [Qwen](https://home.alibabagroup.com/en-US/faqs-corporate-information).
 
-Identidades de modelos / Model identities: [registro del SV](https://github.com/juantoniolloretegea/SV-motor/blob/e0f3728726315076fc016aa126f0497a56daff24/laboratorio/ensayo-ia-y-observabilidad/modelos-de-ia/estandar-comparativo-o-benchmark/CANDIDATOS.csv) · [Claude Fable 5.1](https://www.anthropic.com/claude-fable-and-mythos-5-1).
+[Identidades y fichas de la convocatoria / Participant identities and records](practicas/README.md#participantes-y-expedientes).
 
 © 2026 Juan Antonio Lloret Egea. Algunos derechos reservados. | ORCID: 0000-0002-6634-3351 | Instituto Tecnológico Virtual de la Inteligencia Artificial para el Español™ (ITVIA) | IA eñ™ – La Biblia de la IA™ | ISSN 2695-6411 | Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0).
