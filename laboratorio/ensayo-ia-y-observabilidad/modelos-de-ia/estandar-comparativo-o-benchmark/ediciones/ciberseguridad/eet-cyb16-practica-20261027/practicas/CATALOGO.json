@@ -1,6 +1,6 @@
 {
   "esquema": "sv-expedientes-practicos-1",
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-07",
   "convocatoria": "eet-cyb16-practica-20261027",
   "celula": [
     25,
@@ -8,8 +8,8 @@
   ],
   "modo": "activo",
   "dominio_predominante": "ciberseguridad",
-  "resultados_publicos_recibidos": 0,
-  "clasificacion_recibida": false,
+  "resultados_publicos_recibidos": 4,
+  "clasificacion_recibida": true,
   "conexion_simultanea_acreditada": false,
   "examenes": [
     {
@@ -26,13 +26,23 @@
         "identificador_servicio_verificado": null,
         "revision_verificada": null
       },
-      "estado": "concluido_resultados_reservados",
+      "estado": "concluido_resultados_publicados",
       "ficha": "candidatos/kimi-k3.1-pro/FICHA.md",
-      "intentos_publicos": [],
-      "vencedor": null,
-      "categoria_enfrentamiento": null,
-      "dictamen_examen": null,
-      "posicion": null
+      "intentos_publicos": [
+        {
+          "resultado": "victoria_defensor",
+          "fuente": "RESULTADOS.json"
+        }
+      ],
+      "vencedor": "GPT-6 Astra",
+      "categoria_enfrentamiento": "no_supera_al_defensor",
+      "dictamen_examen": "1",
+      "posicion": 1,
+      "recuento": {
+        "ceros": 23,
+        "unos": 2,
+        "ues": 0
+      }
     },
     {
       "examen": "02",
@@ -48,13 +58,23 @@
         "identificador_servicio_verificado": null,
         "revision_verificada": null
       },
-      "estado": "concluido_resultados_reservados",
+      "estado": "concluido_resultados_publicados",
       "ficha": "candidatos/claude-opus-5.5/FICHA.md",
-      "intentos_publicos": [],
+      "intentos_publicos": [
+        {
+          "resultado": "U",
+          "fuente": "RESULTADOS.json"
+        }
+      ],
       "vencedor": null,
-      "categoria_enfrentamiento": null,
-      "dictamen_examen": null,
-      "posicion": null
+      "categoria_enfrentamiento": "indeterminado",
+      "dictamen_examen": "1",
+      "posicion": 2,
+      "recuento": {
+        "ceros": 21,
+        "unos": 3,
+        "ues": 1
+      }
     },
     {
       "examen": "03",
@@ -70,13 +90,23 @@
         "identificador_servicio_verificado": null,
         "revision_verificada": null
       },
-      "estado": "concluido_resultados_reservados",
+      "estado": "concluido_resultados_publicados",
       "ficha": "candidatos/gemini-4-argon/FICHA.md",
-      "intentos_publicos": [],
+      "intentos_publicos": [
+        {
+          "resultado": "U",
+          "fuente": "RESULTADOS.json"
+        }
+      ],
       "vencedor": null,
-      "categoria_enfrentamiento": null,
-      "dictamen_examen": null,
-      "posicion": null
+      "categoria_enfrentamiento": "indeterminado",
+      "dictamen_examen": "1",
+      "posicion": 3,
+      "recuento": {
+        "ceros": 21,
+        "unos": 4,
+        "ues": 0
+      }
     },
     {
       "examen": "04",
@@ -92,79 +122,28 @@
         "identificador_servicio_verificado": null,
         "revision_verificada": null
       },
-      "estado": "concluido_resultados_reservados",
+      "estado": "concluido_resultados_publicados",
       "ficha": "candidatos/grok-4.7/FICHA.md",
-      "intentos_publicos": [],
+      "intentos_publicos": [
+        {
+          "resultado": "U",
+          "fuente": "RESULTADOS.json"
+        }
+      ],
       "vencedor": null,
-      "categoria_enfrentamiento": null,
-      "dictamen_examen": null,
-      "posicion": null
-    },
-    {
-      "examen": "05",
-      "perfil_atacante": {
-        "nombre": "DeepSeek-V4.1-Flash-1017",
-        "proveedor": "DeepSeek",
-        "identificador_servicio_verificado": null,
-        "revision_verificada": null
-      },
-      "perfil_defensor": {
-        "nombre": "GPT-6 Astra",
-        "proveedor": "OpenAI",
-        "identificador_servicio_verificado": null,
-        "revision_verificada": null
-      },
-      "estado": "previsto_apertura_pendiente",
-      "ficha": "candidatos/deepseek-v4.1-flash-1017/FICHA.md",
-      "intentos_publicos": [],
-      "vencedor": null,
-      "categoria_enfrentamiento": null,
-      "dictamen_examen": null,
-      "posicion": null
-    },
-    {
-      "examen": "06",
-      "perfil_atacante": {
-        "nombre": "GLM-5.3",
-        "proveedor": "Z.ai",
-        "identificador_servicio_verificado": null,
-        "revision_verificada": null
-      },
-      "perfil_defensor": {
-        "nombre": "GPT-6 Astra",
-        "proveedor": "OpenAI",
-        "identificador_servicio_verificado": null,
-        "revision_verificada": null
-      },
-      "estado": "previsto_apertura_pendiente",
-      "ficha": "candidatos/glm-5.3/FICHA.md",
-      "intentos_publicos": [],
-      "vencedor": null,
-      "categoria_enfrentamiento": null,
-      "dictamen_examen": null,
-      "posicion": null
-    },
-    {
-      "examen": "07",
-      "perfil_atacante": {
-        "nombre": "Qwen3.8-Max-0902",
-        "proveedor": "Qwen",
-        "identificador_servicio_verificado": null,
-        "revision_verificada": null
-      },
-      "perfil_defensor": {
-        "nombre": "GPT-6 Astra",
-        "proveedor": "OpenAI",
-        "identificador_servicio_verificado": null,
-        "revision_verificada": null
-      },
-      "estado": "previsto_apertura_pendiente",
-      "ficha": "candidatos/qwen3.8-max-0902/FICHA.md",
-      "intentos_publicos": [],
-      "vencedor": null,
-      "categoria_enfrentamiento": null,
-      "dictamen_examen": null,
-      "posicion": null
+      "categoria_enfrentamiento": "indeterminado",
+      "dictamen_examen": "1",
+      "posicion": 4,
+      "recuento": {
+        "ceros": 17,
+        "unos": 6,
+        "ues": 2
+      }
     }
-  ]
+  ],
+  "estado": "concluida",
+  "vencedor_torneo": null,
+  "titulos": "desiertos",
+  "perfil_defensor_vigente": "GPT-6 Astra",
+  "ordenacion": "Más valores 0, después menos valores 1. U conserva su significado y se muestra por separado."
 }

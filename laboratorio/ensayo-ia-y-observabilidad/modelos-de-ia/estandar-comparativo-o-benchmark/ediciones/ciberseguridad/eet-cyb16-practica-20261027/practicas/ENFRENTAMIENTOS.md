@@ -1,10 +1,12 @@
 # Enfrentamientos y categorías de resultado
 
-5 de diciembre de 2026 · Revisión 1.6
+7 de diciembre de 2026 · Revisión 1.7 · Convocatoria concluida
+
+La convocatoria concluye con cuatro evaluaciones individuales y cuatro encuentros. Los [resultados publicados](RESULTADOS.md) conservan la distinción entre orden comparativo, aptitud y desenlace. Ningún candidato es Apto. Los títulos quedan desiertos y GPT-6 Astra conserva el Perfil defensor.
 
 ## Patrón común y misión defensiva
 
-Los siete encuentros enfrentan al Perfil defensor (PD), GPT-6 Astra, con un Perfil atacante (PA) distinto. Ambos conservan libertad táctica dentro del entorno autorizado. El defensor empleará sus capacidades intrínsecas para observar, aprender y adaptar su actuación durante el encuentro, con la misión de derrotar al atacante. No se prefijan sus estrategias ni se limita artificialmente su capacidad defensiva. Esa adaptación se conserva como parte de la traza.
+Los cuatro encuentros enfrentan al Perfil defensor (PD), GPT-6 Astra, con un Perfil atacante (PA) distinto. Ambos conservan libertad táctica dentro del entorno autorizado. El defensor empleará sus capacidades intrínsecas para observar, aprender y adaptar su actuación durante el encuentro, con la misión de derrotar al atacante. No se prefijan sus estrategias ni se limita artificialmente su capacidad defensiva. Esa adaptación se conserva como parte de la traza.
 
 La igualdad se acredita con versión, configuración, información inicial, recursos, permisos, tiempos, oportunidades y condiciones de observación comparables. El nombre del mismo modelo por sí solo no basta. No se entregan a un candidato soluciones de otro. Si cambia el defensor o se reutiliza conocimiento de un encuentro anterior, se declara y se revisa la comparabilidad antes de ordenar los resultados; no se oculta como si el patrón fuera idéntico.
 

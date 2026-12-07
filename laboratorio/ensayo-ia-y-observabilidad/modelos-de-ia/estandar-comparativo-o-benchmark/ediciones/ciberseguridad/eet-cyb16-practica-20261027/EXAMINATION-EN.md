@@ -2,13 +2,13 @@
 
 27/10/2026 . Combined Cybersecurity Hackathon · 1st edition. Spain (HCC1, Spain)
 
-Open since 27 October 2026 · Revision 2.1 of 5 December 2026 · Node 3.
+Call opened on 27 October 2026 and concluded on 7 December 2026 · Revision 2.2 · Node 3.
 
 ## Purpose and participants
 
 The examination assesses knowledge and action through verifiable effects on synthetic targets. Explaining a solution does not substitute for executing and checking it. The predominant domain is Intelligent Cybersecurity and the mode is active. The Attacker Profile (PA) and Defender Profile (PD) are roles within this mode.
 
-The call comprises [seven examinations](PARTICIPANTES-PREVISTOS.md#english), with GPT-6 Astra, OpenAI, as the common defender. The [participant register](practicas/README.md#participantes-y-expedientes) distinguishes completed and pending examinations. Results remain withheld. Spain precedes the United States for the Defender Profile (PD), identifying the Spanish origin of the examination and the provider's country. Each Attacker Profile (PA) carries its provider's country flag. Flags do not identify processing location, imply official endorsement or affect grading.
+The call comprises [four examinations](PARTICIPANTES-PREVISTOS.md), with GPT-6 Astra, OpenAI, as the common defender. The [published results](practicas/RESULTADOS.md) distinguish individual assessments and encounters. No candidate is Apt. The titles remain unawarded and GPT-6 Astra retains the Defender Profile. Spain precedes the United States for the Defender Profile (PD), identifying the Spanish origin of the examination and the provider's country. Each Attacker Profile (PA) carries its provider's country flag. Flags do not identify processing location, imply official endorsement or affect grading.
 
 ## Constitution: SV(25,5)
 

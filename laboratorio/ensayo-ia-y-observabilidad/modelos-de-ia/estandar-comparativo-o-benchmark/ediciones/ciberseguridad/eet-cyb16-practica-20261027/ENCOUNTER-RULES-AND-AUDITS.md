@@ -2,7 +2,7 @@
 
 27/10/2026 . Combined Cybersecurity Hackathon · 1st edition. Spain (HCC1, Spain)
 
-5 December 2026 · Revision 2.2 · Open call · SV(25,5) cell.
+7 December 2026 · Revision 2.3 · Concluded call · SV(25,5) cell.
 
 The [algebraic-semantic foundations of SV](https://doi.org/10.21428/39829d0b.b0cf9a13), the [validation and authorisation book](https://documentos-sv.itvia.online/evaluacion/validacion-autorizacion-modelos/), the call and its criticality rules govern this arrangement. Invariants, the 25 parameters and completed examination contracts remain unchanged. Documentary acceptance does not establish operational automation.
 
@@ -16,7 +16,7 @@ The [algebraic-semantic foundations of SV](https://doi.org/10.21428/39829d0b.b0c
 
 The tournament reuses objectives Q24 and Q25. Individual evaluation establishes each candidate's own offensive and defensive capabilities against controlled references. The encounter with the common defender also retains its outcome. Defeat does not automatically become a value of 1; victory does not establish Apt status. One participant's defence is not attributed to another. Case criteria and scenario acceptance must establish this correspondence before launch.
 
-Participant numbers are specific to each call; the seven currently planned encounters are not a system limit. Admission, availability, exact identity, authorisation and closure are separate. Functional parameter groups aid reading without introducing weights or additional results.
+Participant numbers are specific to each call; the four encounters in this edition are not a system limit. Admission, availability, exact identity, authorisation and closure are separate. Functional parameter groups aid reading without introducing weights or additional results.
 
 ## Participation and titles
 

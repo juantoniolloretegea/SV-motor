@@ -1,8 +1,8 @@
 # Practical examinations: public audit and confrontation results
 
-5 December 2026 · Revision 1.2 · [Español](README.md)
+7 December 2026 · Revision 1.3 · [Español](README.md)
 
-The open Intelligent Cybersecurity call comprises seven encounters in active mode and an individual assessment of twenty-five critical parameters in the SV(25,5) cell. Each encounter number remains fixed regardless of the order of play. Only administrative status is disclosed. Individual and encounter results remain withheld.
+The concluded Intelligent Cybersecurity call comprises four encounters in active mode and an individual assessment of twenty-five critical parameters in the SV(25,5) cell. Each encounter number remains fixed regardless of the order of play. The [published results](RESULTADOS.md) preserve each individual vector and encounter outcome. No candidate is Apt. The titles remain unawarded and GPT-6 Astra retains the Defender Profile.
 
 The common Defender Profile (PD), GPT-6 Astra, faces a different Attacker Profile (PA) in each examination. The defender's mission is to defeat the attacker while preserving legitimate service. It may fully use its authorized capabilities, analyse observations and adapt its defence during the encounter. Equal conditions do not mean weakening the defender.
 

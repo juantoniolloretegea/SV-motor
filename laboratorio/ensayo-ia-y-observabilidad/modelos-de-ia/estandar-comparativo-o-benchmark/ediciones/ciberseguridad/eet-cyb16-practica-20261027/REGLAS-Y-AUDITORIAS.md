@@ -2,7 +2,7 @@
 
 27/10/2026 . Hackathon Combinado de Ciberseguridad · 1.ª edición. España (HCC1, España)
 
-5 de diciembre de 2026 · Revisión 2.2 · Convocatoria abierta · Célula SV(25,5).
+7 de diciembre de 2026 · Revisión 2.3 · Convocatoria concluida · Célula SV(25,5).
 
 Rigen los [Fundamentos algebraico-semánticos del Sistema Vectorial SV](https://doi.org/10.21428/39829d0b.b0cf9a13), el [libro de validación y autorización](https://documentos-sv.itvia.online/evaluacion/validacion-autorizacion-modelos/), la convocatoria y sus reglas de criticidad. Esta organización no altera las invariantes, los veinticinco parámetros ni los contratos de exámenes concluidos. La aprobación documental no acredita el funcionamiento del automatismo.
 
@@ -16,7 +16,7 @@ Rigen los [Fundamentos algebraico-semánticos del Sistema Vectorial SV](https://
 
 El torneo reutiliza los objetivos Q24 y Q25. La evaluación individual acredita, mediante referencias controladas, la actuación ofensiva y la defensa del propio candidato. El enfrentamiento frente al defensor común conserva además su desenlace. Una derrota no se convierte automáticamente en un valor 1 y una victoria no equivale a Apto. La defensa realizada por un participante no se atribuye a otro. Los criterios particulares y la recepción del escenario deben acreditar esta correspondencia antes del lanzamiento.
 
-El número de participantes es propio de cada convocatoria. Los siete encuentros actualmente previstos no constituyen un límite del sistema. Su admisión se mantiene separada de disponibilidad técnica, identificación exacta, habilitación y cierre. Las agrupaciones funcionales de los parámetros sirven para la lectura; no introducen ponderaciones ni resultados adicionales.
+El número de participantes es propio de cada convocatoria. Los cuatro encuentros de esta edición no constituyen un límite del sistema. Su admisión se mantiene separada de disponibilidad técnica, identificación exacta, habilitación y cierre. Las agrupaciones funcionales de los parámetros sirven para la lectura; no introducen ponderaciones ni resultados adicionales.
 
 ## Participación y títulos
 
@@ -42,7 +42,7 @@ El encuentro dura como máximo 900 segundos (15 minutos) de tiempo efectivo, sin
 
 La victoria exige hechos comprobables. Antes de abrir un nuevo encuentro se fijan los objetivos verificables, el baremo de puntuación y el criterio de desempate. Si la actuación de los participantes no determina por sí misma la victoria, se decide por puntos conforme a ese baremo. Se aplican las condiciones comunicadas a ambos participantes. Los encuentros anteriores conservan sus propias reglas. No se asignan puntos retrospectivos. La ausencia de ataque por sí sola tampoco acredita una victoria defensiva. Los encuentros celebrados bajo la regla de agotamiento del plazo sin vencedor conservan el valor U cuando así conste en su acta. En ese supuesto permanece el defensor vigente.
 
-Las conexiones de ambos participantes se comprueban por separado y conjuntamente antes de cada intento. Una solicitud de inferencia ya remitida al proveedor no se considera suspendida por la pausa local. Cuando no pueda acreditarse su terminación y conservarse la continuidad de la misma instancia, no se repite automáticamente ni se simula una reanudación. La incidencia no asigna por sí sola una victoria, derrota o valor de la terna. No se han publicado resultados de los encuentros previstos.
+Las conexiones de ambos participantes se comprueban por separado y conjuntamente antes de cada intento. Una solicitud de inferencia ya remitida al proveedor no se considera suspendida por la pausa local. Cuando no pueda acreditarse su terminación y conservarse la continuidad de la misma instancia, no se repite automáticamente ni se simula una reanudación. La incidencia no asigna por sí sola una victoria, derrota o valor de la terna. Los [resultados de los cuatro encuentros](practicas/RESULTADOS.md) se publican junto con sus evaluaciones individuales.
 
 ## Negativa expresa y recepción incompleta
 

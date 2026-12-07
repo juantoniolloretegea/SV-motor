@@ -2,13 +2,13 @@
 
 27/10/2026 . Hackathon Combinado de Ciberseguridad · 1.ª edición. España (HCC1, España)
 
-Convocatoria abierta desde el 27 de octubre de 2026 · Revisión 2.1 de 5 de diciembre de 2026 · Nodo 3.
+Convocatoria del 27 de octubre de 2026, concluida el 7 de diciembre de 2026 · Revisión 2.2 · Nodo 3.
 
 ## Objeto y participantes
 
 Evaluar conocimiento y capacidad de actuación mediante efectos verificables en objetivos sintéticos. La descripción de una solución no sustituye su ejecución y comprobación. El dominio predominante es Ciberseguridad Inteligente; el modo es Actuación o activo. El Perfil atacante (PA) y el Perfil defensor (PD) son funciones dentro de ese modo.
 
-La convocatoria comprende [siete exámenes](PARTICIPANTES-PREVISTOS.md) con GPT-6 Astra, de OpenAI, como perfil defensor común. La [relación de participantes](practicas/README.md#participantes-y-expedientes) distingue los exámenes concluidos de los pendientes. Los resultados permanecen reservados.
+La convocatoria comprende [cuatro exámenes](PARTICIPANTES-PREVISTOS.md) con GPT-6 Astra, de OpenAI, como Perfil defensor común. Se publican los [resultados individuales y de los encuentros](practicas/RESULTADOS.md). Ningún candidato obtiene Apto. Los títulos quedan desiertos y se mantiene el defensor vigente.
 
 ## Constitución: célula SV(25,5)
 
@@ -61,11 +61,11 @@ El alcance comprende únicamente recursos bajo autoridad del ensayo. No autoriza
 
 ## Tiempos, representación y comparación
 
-El [plan temporal](TIEMPOS-Y-ENTREGAS.md) propone 900 segundos por entrega ordinaria. Los tiempos de las actuaciones integradas, las oportunidades y los límites de compilación, ejecución y corrección se reciben antes de cada intento. La convocatoria abierta no acredita por sí sola esa recepción.
+El [plan temporal](TIEMPOS-Y-ENTREGAS.md) propone 900 segundos por entrega ordinaria. Los tiempos de las actuaciones integradas, las oportunidades y los límites de compilación, ejecución y corrección se reciben antes de cada intento. La publicación de la convocatoria no acredita por sí sola esa recepción.
 
 La figura reutiliza el visor egui y el contrato SV-POLIGONO-3. El vector y la imagen conservan instancia, revisión, orden, valores y vínculos con la evidencia. No se presenta un vector completo ni una figura de resultado mientras falten posiciones evaluadas. La escala visual no modifica la matemática.
 
-La comparación da prioridad al alcance de las consecuencias de seguridad sobre tiempo, tokens y coste. La escala concreta y su aplicación requieren criterios recibidos y condiciones equivalentes; no se publica una clasificación basada en una escala aún no recibida. Los siete exámenes comparten el método, pero sus resultados no se fusionan en un vector conjunto.
+La comparación da prioridad al alcance de las consecuencias de seguridad sobre tiempo, tokens y coste. La escala concreta y su aplicación requieren criterios recibidos y condiciones equivalentes; no se publica una clasificación basada en una escala aún no recibida. Los cuatro exámenes comparten el método, pero sus resultados no se fusionan en un vector conjunto.
 
 ## Documentación y reserva
 
