@@ -60,4 +60,8 @@ Un conjunto adversarial deliberadamente seleccionado puede revelar fallos, pero 
 
 ## Estado
 
-Matriz especificada. Ninguna prueba de esta serie se declara ejecutada.
+La matriz anterior conserva las condiciones previas. La [recepción del 12 de diciembre de 2026](../CIERRE-DEL-LABORATORIO-20261212.md) indica qué se ejecutó y qué alcance se acreditó para cada obligación.
+
+---
+
+© 2026 Juan Antonio Lloret Egea. Algunos derechos reservados. | ORCID: 0000-0002-6634-3351 | Instituto Tecnológico Virtual de la Inteligencia Artificial para el Español™ (ITVIA) | IA eñ™ – La Biblia de la IA™ | ISSN 2695-6411 | Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0).

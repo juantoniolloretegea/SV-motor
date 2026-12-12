@@ -42,4 +42,8 @@ Se compararán ejecuciones equivalentes con instrumentación habilitada y deshab
 
 ## Estado
 
-Componente seleccionado para experimentación. Integración, compatibilidad por plataforma y cobertura efectiva pendientes de comprobación.
+La [recepción del 12 de diciembre de 2026](../CIERRE-DEL-LABORATORIO-20261212.md) delimita la cobertura demostrada. EIO-05 registró tres pares de tiempos con y sin instrumentación. El intervalo incluyó carga e inferencia. Las limitaciones por plataforma se conservan en su expediente.
+
+---
+
+© 2026 Juan Antonio Lloret Egea. Algunos derechos reservados. | ORCID: 0000-0002-6634-3351 | Instituto Tecnológico Virtual de la Inteligencia Artificial para el Español™ (ITVIA) | IA eñ™ – La Biblia de la IA™ | ISSN 2695-6411 | Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0).

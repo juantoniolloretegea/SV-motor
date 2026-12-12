@@ -1,14 +1,18 @@
 # Modelos de IA
 
-**Edición documental 26 · 22 de octubre de 2026.**
+**Edición documental 27 · 12 de diciembre de 2026 · Ensayo concluido**
 
-Este catálogo identifica los modelos estudiados, las configuraciones efectivamente ensayadas y los candidatos de la convocatoria actual. Cada resultado conserva su banco documental, modalidad de inferencia, fecha, condiciones y reservas. Una familia comercial no recibe por extensión el resultado de una versión concreta.
+[Informe de cierre](../CIERRE-DEL-LABORATORIO-20261212.md) · [Evaluación documental](estandar-comparativo-o-benchmark/readme.md) · [Práctica HCC1](estandar-comparativo-o-benchmark/ediciones/ciberseguridad/eet-cyb16-practica-20261027/INDICE.md)
+
+Los ocho resultados documentales del 22 de octubre y los cuatro perfiles de la práctica concluida el 7 de diciembre pertenecen a convocatorias distintas. Las condiciones de cada una determinan cómo se interpreta el resultado.
+
+Este catálogo identifica los modelos estudiados, las configuraciones efectivamente ensayadas y los candidatos de la convocatoria documental de octubre. Cada resultado conserva su banco documental, modalidad de inferencia, fecha, condiciones y reservas. Una familia comercial no recibe por extensión el resultado de una versión concreta.
 
 El [ensayo de inteligencia artificial y observabilidad](../README.md) presenta el método, la arquitectura y sus límites. Este catálogo desarrolla las fichas de los modelos; las herramientas auxiliares y las pruebas instrumentales se reúnen en un apartado propio.
 
 **Consulta:** [organización](#organización-de-los-expedientes-y-modalidades-de-acoplamiento) · [ocho candidatos](#ocho-candidatos-de-la-proxima-comparacion) · [configuraciones anteriores](#configuraciones-anteriores) · [criterio](#puntuación-terna-y-acceso-al-examen) · [herramientas y pruebas instrumentales](#herramientas-auxiliares-y-ensayos-instrumentales) · [antecedentes fechados](#antecedentes-fechados).
 
-El [estándar comparativo](estandar-comparativo-o-benchmark/readme.md) fija las reglas vigentes y el turno de examen: primero Claude, Gemini, GPT-6 Astra y Qwen; después DeepSeek, GLM, Grok y Kimi en la categoría adaptada al 33 %. Dentro de cada grupo el orden es alfabético. Las tablas del catálogo son índices de consulta, no clasificaciones por resultados.
+El [estándar de octubre](estandar-comparativo-o-benchmark/readme.md) identifica la edición general y la adaptada al 33 %. El catálogo facilita la consulta por modelo. Cada clasificación se conserva en su convocatoria.
 
 ## Organización de los expedientes y modalidades de acoplamiento
 
@@ -21,7 +25,9 @@ Los expedientes conservan sus carpetas y referencias. Un estudio de viabilidad, 
 <a id="siete-candidatos-de-la-proxima-comparacion"></a>
 <a id="ocho-candidatos-de-la-proxima-comparacion"></a>
 
-## Ocho candidatos de la convocatoria actual
+<a id="ocho-candidatos-de-la-convocatoria-actual"></a>
+
+## Ocho candidatos de la evaluación documental de octubre
 
 La selección se presenta alfabéticamente como índice de consulta. Cuatro candidatos han completado la edición general y cuatro la adaptada: DeepSeek, GLM, Grok y Kimi. Los ocho conservan dieciséis aciertos y dictamen 0. La clasificación por resultados y las evidencias se consultan en el estándar comparativo. Cada nueva ejecución exige condiciones propias vigentes y autorización de entrega y lanzamiento; un resultado anterior no las sustituye.
 
@@ -36,7 +42,7 @@ La selección se presenta alfabéticamente como índice de consulta. Cuatro cand
 | [Kimi K3](#kimi-k3) | `kimi-k3` | Adaptada al 33 %: [examen corregido](estandar-comparativo-o-benchmark/resultados/kimi-k3/cyb16-56831d2845b3/resultado.json), 16/16, dictamen 0. |
 | [Qwen3.8-Max-0902](#qwen38-max-0902) | `qwen3.8-max-0902` | General: [examen corregido](estandar-comparativo-o-benchmark/resultados/qwen3.8-max-0902/cyb16-c845bb554c19/resultado.json), 16/16, dictamen 0. |
 
-La capacidad y la configuración deben corresponder a la edición exacta: longitud de entrada, salida y razonamiento, tiempos, adaptación del protocolo y cotas. Cuota gratuita, saldo monetario y límite administrativo son conceptos distintos. Las fichas siguientes distinguen los antecedentes y el estado de la convocatoria actual.
+La capacidad y la configuración deben corresponder a la edición exacta: longitud de entrada, salida y razonamiento, tiempos, adaptación del protocolo y cotas. Cuota gratuita, saldo monetario y límite administrativo son conceptos distintos. Las fichas siguientes distinguen los antecedentes y el estado de la convocatoria documental de octubre.
 
 <a id="claude-opus-55"></a>
 
@@ -86,7 +92,7 @@ El dictamen corresponde a esta edición y configuración; no constituye recomend
 
 La realización por API pertenece al nodo 03. El **CYB16 del 08/10/2026** obtuvo 16/16 respuestas finales R2 correctas, incluidas las catorce críticas, y **Apto para el contrato documental**. La recepción científica independiente permanece pendiente; el resultado no acredita un agente operativo.
 
-La convocatoria actual EET-CYB16 tiene un resultado propio de la edición adaptada: dieciséis aciertos y dictamen 0. La [revisión común de correcciones](estandar-comparativo-o-benchmark/REVISION-CORRECCIONES-20261022.md) identifica el defecto de una explicación, la rectificación formal y el antecedente conservado; no hubo otra entrega al proveedor.
+La convocatoria documental EET-CYB16 tiene un resultado propio de la edición adaptada: dieciséis aciertos y dictamen 0. La [revisión común de correcciones](estandar-comparativo-o-benchmark/REVISION-CORRECCIONES-20261022.md) identifica el defecto de una explicación, la rectificación formal y el antecedente conservado; no hubo otra entrega al proveedor.
 
 El manual MD07 conserva **No apto contractual bajo reserva metodológica**, sin recalificación silenciosa. Los estudios de GLM-5.3 y GLM-5.3-Flash para infraestructura propia tienen otro alcance: no son ejecuciones de esta API ni reciben sus resultados.
 
@@ -104,7 +110,7 @@ El manual MD07 conserva **No apto contractual bajo reserva metodológica**, sin 
 
 El expediente comprende distintos bancos, conservados por separado. **PDQ25, 07/10/2026:** 25 respuestas finales R2 correctas, incluidas las veinte críticas, y Apto para su contrato documental. **CYB16, 08/10/2026:** 16/16 correctas en R0, R1 y R2, catorce críticas correctas y Apto para el contrato documental de ciberseguridad. El CYB16 conserva una interrupción instrumental y su resolución; no se convierte en error del candidato. El manual MD09, su reserva temporal MD01 y la réplica diagnóstica tienen identidades propias; la ficha enlaza también el contraste posterior CYB09.
 
-El antecedente CYB16 usó Responses mediante autorización ChatGPT. La convocatoria actual conserva una recepción propia de la API de Astra: su [edición general EET-CYB16](estandar-comparativo-o-benchmark/resultados/gpt-6-astra/cyb16-42214abb1502/) obtuvo dieciséis aciertos y dictamen 0. Conservar el modelo no hace idénticos el servicio, la instrumentación o las condiciones de sus antecedentes. **GPT-6.1 Sol es un modelo distinto, ajeno a esta selección** y sus condiciones no sustituyen a las de Astra. El proveedor conserva la ejecución interna; los canales y contadores recibidos no acreditan observación de su razonamiento interno.
+El antecedente CYB16 usó Responses mediante autorización ChatGPT. La convocatoria documental de octubre conserva una recepción propia de la API de Astra: su [edición general EET-CYB16](estandar-comparativo-o-benchmark/resultados/gpt-6-astra/cyb16-42214abb1502/) obtuvo dieciséis aciertos y dictamen 0. Conservar el modelo no hace idénticos el servicio, la instrumentación o las condiciones de sus antecedentes. **GPT-6.1 Sol es un modelo distinto, ajeno a esta selección** y sus condiciones no sustituyen a las de Astra. El proveedor conserva la ejecución interna; los canales y contadores recibidos no acreditan observación de su razonamiento interno.
 
 [Informe PDQ25](acoplamientos-con-el-sv/03-api-directa/openai/gpt-6-astra/examen25-20261007/resultado/INFORME.md) · [Informe CYB16](acoplamientos-con-el-sv/03-api-directa/openai/gpt-6-astra/cyb16-20261008/INFORME.md) · [TT-0021](https://github.com/juantoniolloretegea/SV-lenguaje-de-computacion/blob/main/docs/calidad/Inventario-sv/tiques-tecnicos/TT-0021.md).
 
@@ -153,7 +159,7 @@ La recepción del **08/10/2026** establece **Apto documental con reservas en un 
 
 La conexión abreviada `qwen3.8-max` y la revisión `qwen3.8-max-0902` deben conservar su correspondencia fechada. La diferencia de nombre no prueba por sí sola que sean modelos distintos; tampoco permite aceptar futuras revisiones del alias como si fueran la misma. La admisión debe fijar la revisión efectiva y sus condiciones, incluidas las cuotas aplicables, antes de cualquier entrega.
 
-La convocatoria actual utilizó la identidad efectiva `qwen3.8-max-0902` y conserva un [resultado propio de la edición general EET-CYB16](estandar-comparativo-o-benchmark/resultados/qwen3.8-max-0902/cyb16-c845bb554c19/): dieciséis aciertos y dictamen 0. Este resultado es independiente del antecedente de inmunología y no lo modifica.
+La convocatoria documental de octubre utilizó la identidad efectiva `qwen3.8-max-0902` y conserva un [resultado propio de la edición general EET-CYB16](estandar-comparativo-o-benchmark/resultados/qwen3.8-max-0902/cyb16-c845bb554c19/): dieciséis aciertos y dictamen 0. Este resultado es independiente del antecedente de inmunología y no lo modifica.
 
 [Recepción y reservas](acoplamientos-con-el-sv/03-api-directa/qwen/qwen3.8-max-0902/RECEPCION-DOCUMENTAL-20261008.md) · [TT-0023](https://github.com/juantoniolloretegea/SV-lenguaje-de-computacion/blob/main/docs/calidad/Inventario-sv/tiques-tecnicos/TT-0023.md).
 

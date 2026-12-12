@@ -2,7 +2,7 @@
 
 ## Estado
 
-No existen resultados de ejecución correspondientes a este ensayo. Este documento define su estructura de publicación y no constituye evidencia de funcionamiento.
+El ensayo concluyó el 12 de diciembre de 2026. El [informe de cierre](../CIERRE-DEL-LABORATORIO-20261212.md) relaciona operaciones, evidencia y límites. Las secciones siguientes conservan la estructura exigida para documentar cada ejecución.
 
 ## Contenido de cada ejecución
 
@@ -31,3 +31,7 @@ No se incorporarán pesos, cachés de compilación, capturas generales del siste
 El dictamen indicará qué propiedades se comprobaron, cuáles fallaron y cuáles no pudieron examinarse. No transferirá conclusiones entre modelos, cuantizaciones o entornos sin justificar las dependencias pertinentes.
 
 La publicación de resultados en este directorio no constituye aprobación definitiva de la arquitectura ni cierre de otros expedientes del SV.
+
+---
+
+© 2026 Juan Antonio Lloret Egea. Algunos derechos reservados. | ORCID: 0000-0002-6634-3351 | Instituto Tecnológico Virtual de la Inteligencia Artificial para el Español™ (ITVIA) | IA eñ™ – La Biblia de la IA™ | ISSN 2695-6411 | Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0).

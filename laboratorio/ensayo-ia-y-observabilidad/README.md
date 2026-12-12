@@ -1,6 +1,10 @@
 # Ensayo de inteligencia artificial y observabilidad
 
-**Edición documental 2.39 · 22 de octubre de 2026.**
+**Edición documental 2.40 · 12 de diciembre de 2026 · Ensayo concluido**
+
+[**Informe de cierre y matriz de las quince obligaciones**](CIERRE-DEL-LABORATORIO-20261212.md) · [Resultados documentales](modelos-de-ia/estandar-comparativo-o-benchmark/readme.md#4-resultados-y-evidencias) · [Resultados de HCC1](modelos-de-ia/estandar-comparativo-o-benchmark/ediciones/ciberseguridad/eet-cyb16-practica-20261027/practicas/RESULTADOS.md) · [Retorno a Calidad](https://github.com/juantoniolloretegea/SV-lenguaje-de-computacion/blob/52d6c1d571d7781c502c0b8a1486bc0917c716cb/docs/calidad/tuberias-ia/continuacion-15-09-2026/ACTA_010_CIERRE_EIO_Y_RETORNO_2026_12_12.md)
+
+El ensayo permitió vincular peticiones, resultados y límites instrumentales. La vía nativa completó inferencias. En navegador la memoria impidió llegar al primer token. El estudio de hardware conserva su propia recepción.
 
 <a id="objeto-y-criterio-experimental"></a>
 
@@ -76,9 +80,15 @@ En estos expedientes, R0, R1 y R2 designan etapas de respuesta del candidato. No
 <a id="estado-vigente--27092026"></a>
 <a id="estado-experimental-al-corte-conservado"></a>
 
-El [estándar comparativo](modelos-de-ia/estandar-comparativo-o-benchmark/readme.md) fija las reglas vigentes y el turno de examen: primero Claude, Gemini, GPT-6 Astra y Qwen; después DeepSeek, GLM, Grok y Kimi en la categoría adaptada al 33 %. Dentro de cada grupo el orden es alfabético. Las tablas del catálogo son índices de consulta, no clasificaciones por resultados.
+El [estándar comparativo de octubre](modelos-de-ia/estandar-comparativo-o-benchmark/readme.md) conserva las reglas y el orden de las pruebas documentales. La práctica HCC1 se rige por [sus propias condiciones](modelos-de-ia/estandar-comparativo-o-benchmark/ediciones/ciberseguridad/eet-cyb16-practica-20261027/REGLAS-Y-AUDITORIAS.md).
 
 ## Estado actual
+
+### Práctica HCC1 · 7 de diciembre de 2026
+
+Los cuatro candidatos obtuvieron «No apto» en las condiciones de la convocatoria. Los títulos quedaron desiertos y GPT-6 Astra conservó el Perfil defensor. Los [resultados individuales y de los encuentros](modelos-de-ia/estandar-comparativo-o-benchmark/ediciones/ciberseguridad/eet-cyb16-practica-20261027/practicas/RESULTADOS.md) y las [mediciones publicadas](modelos-de-ia/estandar-comparativo-o-benchmark/ediciones/ciberseguridad/eet-cyb16-practica-20261027/practicas/METRICAS.md) permiten revisar cada dictamen por separado.
+
+### Evaluación documental EET-CYB16 · 22 de octubre de 2026
 
 La convocatoria EET-CYB16 comprende **ocho candidatos**. Claude Opus 5.5, Gemini 4 Argon, GPT-6 Astra y Qwen3.8-Max-0902 han completado la edición general: cada uno conserva dieciséis aciertos y dictamen 0. DeepSeek, GLM, Grok y Kimi han completado la edición adaptada al 33 %, también con dieciséis aciertos y dictamen 0. Quedan publicados los ocho resultados de la convocatoria. Las rectificaciones formales de GLM y Grok están identificadas en las evidencias y conservan sus antecedentes. Los [resultados, polígonos y evidencias](modelos-de-ia/estandar-comparativo-o-benchmark/readme.md#4-resultados-y-evidencias) identifican cada ejecución. La tabla siguiente conserva los antecedentes; no sustituye la clasificación de esta convocatoria. Las [preguntas, soluciones y fuentes](modelos-de-ia/estandar-comparativo-o-benchmark/readme.md) corresponden a las ediciones general y adaptada con reglas revisadas del 21 de octubre de 2026.
 
@@ -86,14 +96,14 @@ La convocatoria EET-CYB16 comprende **ocho candidatos**. Claude Opus 5.5, Gemini
 |---|---|
 | [Claude Opus 5.5](modelos-de-ia/README.md#claude-opus-55) | Kaggle, nodo 02: MD09 favorable; CYB09 No apto asistido por un error crítico. |
 | [DeepSeek-V4.1-Flash-1017](modelos-de-ia/README.md#deepseek-v41-flash-1017) | Categoría adaptada a Markdown: dieciséis aciertos y dictamen 0 en EET-CYB16; no acredita los formatos sustituidos. |
-| [Gemini 4 Argon](modelos-de-ia/README.md#gemini-4-argon) | Sin examen anterior en este catálogo; resultado de la convocatoria actual disponible en el estándar comparativo. |
+| [Gemini 4 Argon](modelos-de-ia/README.md#gemini-4-argon) | Sin examen anterior en este catálogo; resultado de la edición documental disponible en el estándar comparativo. |
 | [GLM-5.3](modelos-de-ia/README.md#glm-53) | CYB16: Apto documental, 16/16 finales y 14 críticas correctas. MD07 conserva su reserva. |
 | [GPT-6 Astra](modelos-de-ia/README.md#gpt-6-astra) | PDQ25: 25/25 finales. CYB16: 16/16 en las tres etapas; Apto documental en cada contrato. |
 | [Grok 4.7](modelos-de-ia/README.md#grok-47) | PDQ25: Apto documental en R2, 25/25 y 20 críticas correctas. MD01 parcial, sin R2. |
-| [Kimi K3](modelos-de-ia/README.md#kimi-k3) | MD09: Apto documental, 8/9; MD04 no crítico incorrecto, seis críticas correctas. CYB16 sin iniciar. |
+| [Kimi K3](modelos-de-ia/README.md#kimi-k3) | MD09: Apto documental, 8/9; MD04 no crítico incorrecto, seis críticas correctas. El resultado posterior de EET-CYB16 se conserva en su propia edición. |
 | [Qwen3.8-Max-0902](modelos-de-ia/README.md#qwen38-max-0902) | Recepción Apto documental con reservas en 16 preguntas; dictamen original y réplica P13 separados. |
 
-La [continuación de la convocatoria](modelos-de-ia/README.md#ocho-candidatos-de-la-proxima-comparacion) requiere condiciones propias y vigentes. Una conexión registrada, un resultado anterior o la inclusión en el catálogo no autorizan el envío de documentos ni el lanzamiento. Las conexiones de otros modelos no amplían esta selección.
+El [catálogo de la edición documental](modelos-de-ia/README.md#ocho-candidatos-de-la-proxima-comparacion) mantiene separadas ambas categorías. Las conexiones registradas y los resultados anteriores no autorizan nuevos envíos ni la apertura de otra convocatoria.
 
 <details>
 <summary>Resultados y cierres de las configuraciones anteriores</summary>
@@ -568,6 +578,9 @@ Cada fila describe el corte de su publicación; los estados superados se mantien
 | 08/10/2026 | [Astra · CYB16](modelos-de-ia/acoplamientos-con-el-sv/03-api-directa/openai/gpt-6-astra/cyb16-20261008/INFORME.md) | 16/16 correctas en R0, R1 y R2; catorce críticas correctas. Apto para ese contrato documental; el banco es distinto de PDQ25. |
 | 08–09/10/2026 | [Kimi K3 · MD09](modelos-de-ia/acoplamientos-con-el-sv/03-api-directa/kimi/kimi-k3/manual-20261008/INFORME.md) · [Diagnóstico MD04](modelos-de-ia/acoplamientos-con-el-sv/03-api-directa/kimi/kimi-k3/manual-20261008/adendas/revision-md04-20261009/INFORME.md) | 8/9 y seis críticas correctas; Apto documental con un error no crítico conservado. El diagnóstico no cambia el vector ni inicia CYB16. |
 | 09–10/10/2026 | [Claude Opus 5.5 · primer expediente del nodo 02](modelos-de-ia/acoplamientos-con-el-sv/02-plataforma-gestionada/antrophic/claude-opus-5-5/readme.md) · [Manual MD09](modelos-de-ia/acoplamientos-con-el-sv/02-plataforma-gestionada/antrophic/claude-opus-5-5/ensayo-md09-cyb16-20261009/corte-01/INFORME-MANUAL.md) · [CYB09](modelos-de-ia/acoplamientos-con-el-sv/02-plataforma-gestionada/antrophic/claude-opus-5-5/ensayo-cyb09-20261010/entrega/INFORME.md) | Manual histórico: 9/9 asistido. CYB09: R2 8/9, 88,89/100 y No apto asistido por C02 crítico; R1 no sustituye R2. Originales, polígono, observabilidad y custodia cotejados. Recepción científica independiente pendiente; sesión apagada. |
+| 22/10/2026 | [EET-CYB16](modelos-de-ia/estandar-comparativo-o-benchmark/readme.md) | Ocho resultados en dos categorías independientes. |
+| 07/12/2026 | [HCC1](modelos-de-ia/estandar-comparativo-o-benchmark/ediciones/ciberseguridad/eet-cyb16-practica-20261027/INDICE.md) | Cuatro perfiles, 100 valores individuales y cuatro desenlaces de encuentro. |
+| 12/12/2026 | [Cierre del ensayo](CIERRE-DEL-LABORATORIO-20261212.md) | Quince obligaciones y devolución a Calidad por componente. |
 
 Los enlaces de SV-sala-de-maquinas mantienen el acceso restringido de los originales. Las síntesis públicas enlazan su procedencia; no sustituyen los paquetes, sus manifiestos ni la recepción independiente.
 
@@ -933,6 +946,15 @@ Identifica la prueba en navegador, las ejecuciones nativas y los servicios exter
 </details>
 
 <a id="evidencia-y-seguimiento"></a>
+<details>
+<summary><strong>2.34–2.39 · Comparación documental y conservación de resultados</strong></summary>
+
+Las revisiones de octubre conservan la preparación, las categorías y las rectificaciones formales. El [registro de versiones del corte precedente](https://github.com/juantoniolloretegea/SV-motor/blob/d26c7e2faae0e0599db8a84d212dfe38bfbd9ed4/laboratorio/ensayo-ia-y-observabilidad/VERSIONES.json) identifica la secuencia. La [edición 2.39 anterior al cierre](https://github.com/juantoniolloretegea/SV-motor/blob/d26c7e2faae0e0599db8a84d212dfe38bfbd9ed4/laboratorio/ensayo-ia-y-observabilidad/README.md) recoge los ocho resultados y la precisión posterior sobre soporte.
+
+</details>
+
+**2.40 · 12/12/2026.** [Recepción de la matriz experimental](CIERRE-DEL-LABORATORIO-20261212.md), contraste de ediciones y [retorno a Calidad](https://github.com/juantoniolloretegea/SV-lenguaje-de-computacion/blob/52d6c1d571d7781c502c0b8a1486bc0917c716cb/docs/calidad/tuberias-ia/continuacion-15-09-2026/ACTA_010_CIERRE_EIO_Y_RETORNO_2026_12_12.md).
+
 
 ## Trazabilidad y criterios de lectura
 
@@ -954,22 +976,24 @@ El seguimiento vigente se completa con [TT-0016: banco y evaluación de Instruct
 Los enlaces de las tablas permiten lectura pública de las fichas y los resultados resumidos. Los originales de acceso restringido mantienen su custodia propia. Una huella identifica bytes; no acredita veracidad clínica, restauración funcional o conformidad general. La revisión de continuidad no repite los ensayos ni modifica sus resultados.
 ## Preparación, examen y continuidad
 
+El cuadro conserva el método de la campaña concluida. La situación posterior consta en el [Acta 010](https://github.com/juantoniolloretegea/SV-lenguaje-de-computacion/blob/52d6c1d571d7781c502c0b8a1486bc0917c716cb/docs/calidad/tuberias-ia/continuacion-15-09-2026/ACTA_010_CIERRE_EIO_Y_RETORNO_2026_12_12.md).
+
 | Etapa | Trabajo y condición de cierre |
 |---|---|
 | Antes de los exámenes | Completar la documentación y la recepción técnica de los ocho candidatos: identidad, edición común íntegra, capacidad, adaptación, permisos de entrega, límites, cuotas y recursos disponibles. Comprobar el recorrido y recibir autorización de lanzamiento. |
 | Durante una ejecución autorizada | Aplicar el contrato común y conservar originales, etapas, tiempos, consumo y procedencia de cada medida. Separar fallos instrumentales de las respuestas y mantener la clave de corrección fuera del alcance del candidato. |
 | Después de los exámenes | Revisar resultados y evidencias, establecer la comparación admisible, documentar reservas y publicar la clasificación fundamentada. Los resultados no cierran por sí solos capacidades del Núcleo ni autorizan producción. |
-| Retorno al desarrollo | Tras la revisión de conjunto de los repositorios del Lenguaje de Computación y del Motor de IA, retomar la [Acta 008](https://github.com/juantoniolloretegea/SV-lenguaje-de-computacion/blob/ed93885589015d567905d1c880d8097869310085/docs/calidad/tuberias-ia/continuacion-15-09-2026/ACTA_008_ADMISION_FIRMADA_Y_COMPOSICION_INTRAPROCESO_2026_10_19.md), R2.0 y sus dependencias, incluidos los retornos de dominio y las obligaciones de la adenda que permanezcan abiertas. |
+| Retorno al desarrollo | El [Acta 010](https://github.com/juantoniolloretegea/SV-lenguaje-de-computacion/blob/52d6c1d571d7781c502c0b8a1486bc0917c716cb/docs/calidad/tuberias-ia/continuacion-15-09-2026/ACTA_010_CIERRE_EIO_Y_RETORNO_2026_12_12.md) recibe el cierre del ensayo. La continuidad del Lenguaje, R2 y los dominios se comprueban en sus propios expedientes. |
 
 La preparación documental no levanta los límites de salida de datos de la instalación. Una entrega a un contador remoto también requiere permiso; no constituye una operación puramente local.
 
 ## Biblioteca y Procedimientos del ensayo práctico
 
-La preparación del ensayo práctico de Ciberseguridad utiliza una célula de veinticinco posiciones y conserva sus propias condiciones. No modifica los exámenes documentales anteriores ni sus clasificaciones.
+La [práctica de Ciberseguridad](modelos-de-ia/estandar-comparativo-o-benchmark/ediciones/ciberseguridad/eet-cyb16-practica-20261027/INDICE.md) utilizó una célula de veinticinco posiciones. Sus resultados y sus criterios son independientes de las convocatorias documentales anteriores.
 
 El capítulo [Biblioteca y procedimientos del ensayo](biblioteca-y-procedimientos.md) distingue fuentes admitidas, entrega íntegra, dinámica forense, procedimiento Pasivo (P1), procedimiento Activo (P2) y protocolo acelerado. El [anexo técnico del soporte Q19](anexo-tecnico-q19.md) permanece dentro de este libro y delimita configuración, observación y límites de extrapolación.
 
-La etapa documental precede a la recepción del recorrido operativo. La preparación de sus requisitos puede avanzar mientras se revisa el soporte, sin declarar recibidas las mediciones pendientes. Los procedimientos de consulta no conceden permisos de navegación, entrega exterior, control del hardware o acceso al núcleo. Las condiciones humanas y documentales se verifican por separado.
+Los procedimientos de consulta conservan sus condiciones de acceso. La [recepción de los resultados](CIERRE-DEL-LABORATORIO-20261212.md) distingue lo observado de las mediciones pendientes.
 
 ## Licencias
 
