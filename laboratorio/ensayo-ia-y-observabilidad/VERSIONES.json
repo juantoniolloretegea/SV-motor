@@ -1,21 +1,18 @@
 {
   "esquema": "sv.eio.registro-versiones/1",
-  "edicion_documental": "2.39",
-  "fecha_corte": "2026-10-22",
-  "commit_base_consultado": "ca80a38510cadebb287b218eea0986759098e4f5",
+  "edicion_documental": "2.40",
+  "fecha_corte": "2026-12-12",
+  "commit_base_consultado": "d26c7e2faae0e0599db8a84d212dfe38bfbd9ed4",
   "criterio": "Identidad separada para modelo, aplicacion, componente MCP, archivo de conservacion y edicion documental",
   "revision_actual": {
-    "version": "2.39",
+    "version": "2.40",
     "commit": "El que contiene este archivo; sin autorreferencia circular",
-    "naturaleza": "cierre_ocho_resultados_eet_cyb16",
+    "naturaleza": "cierre_documental_ensayo_ia_y_observabilidad",
     "inferencias_nuevas_por_publicacion": 0,
-    "resultados_incorporados": [
-      "kimi-k3"
-    ],
     "cambios": [
-      "Ocho resultados corregidos; categorías separadas",
-      "Kimi conserva condiciones, límites y evidencia; sin repetición",
-      "Siete intentos anteriores idénticos; catálogo documental 26"
+      "Cierre documentado de EIO-GITHUB-01 con las quince obligaciones de EIO-CONTRATO-01.",
+      "Resultados diferenciados de EET-CYB16 documental y HCC1 práctica.",
+      "Se conserva la recepción separada del soporte."
     ]
   },
   "componentes": [
@@ -1847,5 +1844,56 @@
     ],
     "fuente": "modelos-de-ia/estandar-comparativo-o-benchmark/COMPARACION.json",
     "lanzamiento_autorizado_por_este_registro": false
+  },
+  "revision_2_39_conservada": {
+    "version": "2.39",
+    "commit": "El que contiene este archivo; sin autorreferencia circular",
+    "naturaleza": "cierre_ocho_resultados_eet_cyb16",
+    "inferencias_nuevas_por_publicacion": 0,
+    "resultados_incorporados": [
+      "kimi-k3"
+    ],
+    "cambios": [
+      "Ocho resultados corregidos; categorías separadas",
+      "Kimi conserva condiciones, límites y evidencia; sin repetición",
+      "Siete intentos anteriores idénticos; catálogo documental 26"
+    ]
+  },
+  "cierre_eio_20261212": {
+    "id": "EIO-GITHUB-01",
+    "estado": "concluido",
+    "suceso": "S39",
+    "fecha": "2026-12-12",
+    "documento": "CIERRE-DEL-LABORATORIO-20261212.md",
+    "contrato": "contrato/README.md",
+    "matriz_inicial": "pruebas/README.md",
+    "matriz_eio_05": "resultados/continuacion-05/MATRIZ.tsv",
+    "corte_antecedente_2_39": "d26c7e2faae0e0599db8a84d212dfe38bfbd9ed4",
+    "revision_base_anterior": "ca80a38510cadebb287b218eea0986759098e4f5",
+    "ediciones": [
+      {
+        "id": "eet-cyb16-20261021",
+        "alcance": "documental",
+        "candidatos": 8,
+        "grupos": [
+          4,
+          4
+        ],
+        "posiciones_por_candidato": 16,
+        "fuente": "modelos-de-ia/estandar-comparativo-o-benchmark/COMPARACION.json"
+      },
+      {
+        "id": "eet-cyb16-practica-20261027",
+        "alcance": "practica_hcc1",
+        "candidatos": 4,
+        "posiciones_por_candidato": 25,
+        "encuentros": 4,
+        "cierre": "2026-12-07",
+        "fuente": "modelos-de-ia/estandar-comparativo-o-benchmark/ediciones/ciberseguridad/eet-cyb16-practica-20261027/practicas/RESULTADOS.md",
+        "mediciones": "modelos-de-ia/estandar-comparativo-o-benchmark/ediciones/ciberseguridad/eet-cyb16-practica-20261027/practicas/METRICAS.md"
+      }
+    ],
+    "cierre_hardware_incluido": false,
+    "autoriza_produccion": false
   }
 }
