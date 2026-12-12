@@ -1,6 +1,6 @@
 # Practical examinations: public audit and confrontation results
 
-7 December 2026 · Revision 1.3 · [Español](README.md)
+7 December 2026 · Revision 1.3 · Disclosure note updated on 12 December 2026 · [Español](README.md)
 
 The concluded Intelligent Cybersecurity call comprises four encounters in active mode and an individual assessment of twenty-five critical parameters in the SV(25,5) cell. Each encounter number remains fixed regardless of the order of play. The [published results](RESULTADOS.md) preserve each individual vector and encounter outcome. No candidate is Apt. The titles remain unawarded and GPT-6 Astra retains the Defender Profile.
 
@@ -35,7 +35,7 @@ The environment record must identify physical or virtual resources, firmware and
 
 Both provider API connections must be independently identified, concurrently checked and observed throughout the shared work interval. Authentication, catalogue availability, inference admission and response progress are different states. One unavailable or unobserved required connection prevents a valid start or triggers the received incident policy; it never creates a candidate defeat. The document does not certify that real connections have been tested.
 
-Public questions and [booklets](../BOOKLETS.md) are available. Solutions, marking material and reserved variants remain withheld while needed to protect the open examination. Candidate answers that disclose solutions are not published prematurely. A third party must be able to distinguish documentary audit, computational replay of retained originals and experimental reproduction; unavailable material is an explicit limit. Repeating a remote model call is not guaranteed to reproduce its original output byte for byte.
+Public questions and [booklets](../BOOKLETS.md) are available. The release covers the results, measurements and supporting evidence selected for publication. Solutions, grading materials, reserved variants and original responses remain restricted. Any further release requires a separate review. A third party must be able to distinguish documentary audit, computational replay of retained originals and experimental reproduction; unavailable material is an explicit limit. Repeating a remote model call is not guaranteed to reproduce its original output byte for byte.
 
 The Arbiter–Director must govern authorized execution and the transition between examinations. The automated sequence still requires integrated validation with two consecutive synthetic examinations and a different contract; published folders do not prove that implementation.
 

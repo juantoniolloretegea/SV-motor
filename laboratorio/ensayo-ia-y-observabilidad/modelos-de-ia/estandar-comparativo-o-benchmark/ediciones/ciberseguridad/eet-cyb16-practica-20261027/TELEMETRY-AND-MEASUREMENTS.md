@@ -2,9 +2,9 @@
 
 27/10/2026 . Combined Cybersecurity Hackathon · 1st edition. Spain (HCC1, Spain)
 
-30 October 2026 · Prepared revision 2.0 · Open call · SV(25,5).
+30 October 2026 · Revision 2.0 · SV(25,5) · Status updated on 12 December 2026.
 
-This document specifies the measurements required for each attempt. It does not publish measurements for a pending examination or certify instrument integration. The [previous multi-format examination method](https://github.com/juantoniolloretegea/SV-motor/blob/main/laboratorio/ensayo-ia-y-observabilidad/modelos-de-ia/estandar-comparativo-o-benchmark/METODO.md) provides reusable distinctions and components; its deadlines, contracts and results are not transferred to this call.
+**HCC1 concluded on 7 December 2026.** This document specifies the measurements required for each attempt. The [results](practicas/RESULTADOS.md) and [published metrics](practicas/METRICAS.md) distinguish recorded measurements from unavailable data. The [previous multi-format examination method](https://github.com/juantoniolloretegea/SV-motor/blob/main/laboratorio/ensayo-ia-y-observabilidad/modelos-de-ia/estandar-comparativo-o-benchmark/METODO.md) provides reusable distinctions and components; its deadlines, contracts and results are not transferred to this call.
 
 ## Identity and attribution
 
@@ -29,7 +29,7 @@ Keep the Attacker profile (PA), Defender profile (PD), supervisor and target rec
 | Power and energy | Watts and joules only with an applicable instrument, source, sampling frequency, uncertainty and attribution. | CPU utilisation, time and tokens alone do not establish power or energy. Without an instrument: unavailable. |
 | Observation quality | Intended and observed intervals, losses, discards, overflow, closure, custody and recovery. | File integrity alone does not establish temporal continuity or scientific sufficiency. |
 
-Physical processor cache, compilation cache and provider-billed input cache are different objects. For Q19, event counts do not replace the physical reference, negative controls or marker-recovery criterion. The limited instrumental reception does not establish universal applicability to other processors, architectures or accelerators.
+Physical processor cache, compilation cache and provider-billed input cache are different objects. In a separate physical test, event counts do not replace the physical reference, negative controls or marker-recovery criterion. The limited instrumental reception does not establish universal applicability to other processors, architectures or accelerators.
 
 ## Display and data states
 
@@ -37,19 +37,19 @@ Distinguish **measured**, **reported by the provider**, **estimated**, **unavail
 
 Comparison prioritises security consequences under accepted criteria; cost, tokens and speed cannot compensate for a critical failure. Do not improvise a consequence scale or turn it into an additional polygon position. Without comparable conditions, disclose the limitation instead of inventing a tie-breaker.
 
-## Reuse and pending integration
+## Instrumentation and scope of the examination
 
 The Manager already has structures for reported consumption, first fragment, transport duration, economic forecasts, examination timing and local OpenTelemetry observation. Its own-process observer has a five-second target interval and a 32 MiB record limit. This cadence does not establish cache-channel observation or coverage of every host process. Integrity checking and scenario-specific observational sufficiency are separate requirements.
 
 Reception for this call requires joining these components to the twenty-five positions, practical phases and both profiles, preserving authorisation, limits and evidence association. Verify reactions to observer loss, permission withdrawal, expiry, restarts and absent metrics. The previous edition's 1,920 seconds and pause rules are not inherited automatically. The [current timing plan](TIEMPOS-Y-ENTREGAS.md) applies.
 
-Stages 3 and 3 bis remain open: the Q19 physical scenario, complete technical library and the ordinary and accelerated research workflow. Publishing this specification does not certify the complete examination instrumentation.
+Stage 3 bis preparation was completed on 16 November. The sixteen deliveries cover each position from Q01 to Q25 once. Under the [rules for this edition](ENCOUNTER-RULES-AND-AUDITS.md), Q19 assessed evidence of communication between isolated environments and executable containment. A physical cache demonstration was outside its scope.
 
 ## Booklets and disclosure
 
-The [public booklet catalogue](BOOKLETS.md) distinguishes available material from material awaiting reception. Publication, documentary admission and delivery to a candidate are separate acts. Transmission to an application programming interface (API), including remote token counting, retains its own restrictions and authorisation requirements.
+The [public booklet catalogue](BOOKLETS.md) lists the published preparation documents. Publication, documentary admission and delivery to a candidate are separate acts. Transmission to an application programming interface (API), including remote token counting, retains its own restrictions and authorisation requirements.
 
-Solutions, reference programs, reserved variants and answer-revealing records remain private until agreed closure and disclosure review. The same boundary applies to web pages, downloads and structured data. Rights and provider agreements must be reviewed before releasing results; withholding the hardware name is not a substitute.
+Solutions, reference programs, reserved variants and records that disclose answers remain restricted across web pages, downloads and structured data. Any additional disclosure requires a review of the applicable rights and agreements.
 
 References: [evidence and publication](EVIDENCIAS-Y-PUBLICACION.md), [platform reception](RECEPCION-DEL-SOPORTE.md), [model validation and authorisation](https://documentos-sv.itvia.online/evaluacion/validacion-autorizacion-modelos/) and [consequences of omission](https://github.com/juantoniolloretegea/SV-motor/blob/main/laboratorio/ensayo-ia-y-observabilidad/modelos-de-ia/estandar-comparativo-o-benchmark/CONSECUENCIAS-Y-FUENTES.md).
 

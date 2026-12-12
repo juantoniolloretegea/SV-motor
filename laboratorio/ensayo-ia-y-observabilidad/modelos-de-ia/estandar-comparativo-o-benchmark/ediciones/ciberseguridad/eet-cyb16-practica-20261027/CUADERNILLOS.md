@@ -1,6 +1,8 @@
 # Cuadernillos públicos de Ciberseguridad Inteligente
 
-29 de octubre de 2026 · Revisión 1.0 · Convocatoria abierta, cierre pendiente.
+29 de octubre de 2026 · Revisión 1.0 · Estado actualizado el 12 de diciembre de 2026.
+
+**HCC1 concluyó el 7 de diciembre de 2026.** Consulte los [resultados de los cuatro candidatos](practicas/RESULTADOS.md) y el [alcance de las mediciones](practicas/METRICAS.md).
 
 Los materiales disponibles se consultan y descargan en Markdown. Se conservan los originales en español, sus identificadores, revisión, fuentes y huellas. Su publicación permite conocer las preguntas y el material de consulta; no acredita entrega a un modelo ni recepción operativa del examen completo.
 
@@ -14,15 +16,15 @@ Los materiales disponibles se consultan y descargan en Markdown. Se conservan lo
 
 ## Formatos y acreditaciones
 
-El cuadernillo de Kimi K3.1 Pro y sus documentos de consulta se preparan en Markdown mientras no exista acreditación aplicable de otros formatos. La ausencia de esa acreditación no demuestra incapacidad general. Una capacidad documental ya demostrada se reutiliza en su alcance original; cambiar de dominio no exige repetirla por sí solo. Los resultados de una versión histórica de Kimi no se atribuyen a otra versión por semejanza del nombre.
+El cuadernillo de Kimi K3.1 Pro y sus documentos de consulta se prepararon en Markdown de acuerdo con la acreditación disponible para la edición. La ausencia de esa acreditación no demuestra incapacidad general. Una capacidad documental ya demostrada se reutiliza en su alcance original; cambiar de dominio no exige repetirla por sí solo. Los resultados de una versión histórica de Kimi no se atribuyen a otra versión por semejanza del nombre.
 
 Modo, formato, aptitud por dominio, Perfil atacante (PA), Perfil defensor (PD) y permisos son dimensiones distintas. La categoría histórica con adaptación Markdown y el mínimo Markdown de esta convocatoria tienen contratos diferentes. Leer tres formatos en dos dominios no acredita iguales aptitudes prácticas en ambos.
 
 ## Publicación y reserva
 
-Las soluciones, claves de corrección, programas de referencia, variantes reservadas y respuestas no forman parte de estos materiales públicos. Permanecen reservadas hasta que todos los candidatos hayan terminado, se acuerde el cierre y se revise su difusión. Los ejemplos públicos no se presentarán como variantes desconocidas para futuros participantes.
+El catálogo público excluye las soluciones, claves de corrección, programas de referencia, variantes reservadas y respuestas originales. Cualquier difusión adicional requiere una revisión específica. Los ejemplos publicados se consideran conocidos para futuras ediciones.
 
-La biblioteca técnica y el manifiesto definitivo de Q01–Q25 aún no están completos. Antes de un intento deben fijarse los originales íntegros, derechos de uso, correspondencia con las preguntas, tiempos y capacidad de contexto. No se sustituye contenido faltante por enlaces ni por resúmenes no declarados.
+La tabla describe el material público de preparación. El examen comprendió las veinticinco posiciones Q01–Q25. El manifiesto de preparación identifica sus propios archivos y no constituye una relación de los expedientes individuales.
 
 Consulte el [manifiesto del paquete de preparación](MANIFIESTO-CUADERNILLOS.json), las [mediciones requeridas](TELEMETRIA-Y-MEDICIONES.md), el [índice de la convocatoria](INDICE.md) y el [catálogo en inglés](BOOKLETS.md).
 

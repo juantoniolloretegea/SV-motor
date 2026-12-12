@@ -1,6 +1,6 @@
 # Evidencia, representación y publicación
 
-28 de octubre de 2026 · Revisión 1.0 · SV(25,5).
+28 de octubre de 2026 · Revisión 1.0 · SV(25,5) · Estado actualizado el 12 de diciembre de 2026.
 
 Cada resultado relaciona edición, revisión, participante, configuración, oportunidad, objetivo, autorización, observación y regla aplicada. Se conservan fecha UTC, duración monotónica, identidad y huella de artefactos, peticiones, respuestas y efectos. Los valores desconocidos permanecen nulos con causa; no se sustituyen por cero. Los contenidos extensos se custodian por identidad y se vinculan mediante referencias.
 
@@ -20,9 +20,9 @@ El Perfil atacante (PA) y el Perfil defensor (PD) conservan registros y resultad
 
 ## Reserva y difusión
 
-La convocatoria permanece abierta, sin fecha de cierre declarada. Las soluciones, claves de corrección, programas de referencia, variantes reservadas, respuestas y registros que permitan deducirlas permanecen privados hasta finalizar los candidatos admitidos, acordar el cierre y revisar su difusión. La reserva alcanza HTML, Markdown, PDF, JSON, CSV, descargas y accesos directos.
+La convocatoria concluyó el 7 de diciembre de 2026. Se publicaron los [resultados y las células de los cuatro candidatos](practicas/RESULTADOS.md), los desenlaces de los encuentros y las [mediciones seleccionadas](practicas/METRICAS.md).
 
-La publicación comprende convocatoria, objetivos, fuentes, reglas, tiempos y estado. Los resultados requieren revisión de validez, alcance, derechos de difusión y acuerdos aplicables. La identidad gráfica de los participantes no acredita la ubicación física de ejecución.
+Las soluciones, las claves de corrección, los programas de referencia, las variantes reservadas, las respuestas originales y los registros que permitan deducirlas conservan sus restricciones de acceso. La reserva se aplica a la web, las descargas, los datos estructurados y los accesos directos. Toda difusión adicional requiere revisar la validez, el alcance, los derechos y los acuerdos aplicables. La identidad gráfica de los participantes no acredita la ubicación física de ejecución.
 
 La versión española y la inglesa deben expresar las mismas condiciones. Se conservan los selectores, pestañas, índice, ayudas y estilos comunes del SV. «Soluciones reservadas» mantiene su posición visual sin enlace de descarga. No se ofrecen formatos inexistentes ni una figura con valores pendientes.
 

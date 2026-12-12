@@ -1,6 +1,8 @@
 # Public Intelligent Cybersecurity booklets
 
-29 October 2026 · Revision 1.0 · Open call, closure pending.
+29 October 2026 · Revision 1.0 · Status updated on 12 December 2026.
+
+**HCC1 concluded on 7 December 2026.** See the [results for all four candidates](practicas/RESULTADOS.md) and [measurement scope](practicas/METRICAS.md).
 
 Available material can be read and downloaded in Markdown. The Spanish originals retain their identifiers, revision, sources and digests. Publication exposes questions and consultation material; it does not establish delivery to a model or operational reception of the complete examination.
 
@@ -14,15 +16,15 @@ Available material can be read and downloaded in Markdown. The Spanish originals
 
 ## Formats and accreditation
 
-Kimi K3.1 Pro's booklet and consultation documents use Markdown until applicable evidence establishes other format capabilities. Missing accreditation does not establish general incapacity. A demonstrated documentary capability is reused within its original scope; a change of domain alone does not require repeating it. Results from a historical Kimi version are not transferred to a different version based on a similar name.
+Kimi K3.1 Pro's booklet and consultation documents were prepared in Markdown based on the accreditation available for this edition. Missing accreditation does not establish general incapacity. A demonstrated documentary capability is reused within its original scope; a change of domain alone does not require repeating it. Results from a historical Kimi version are not transferred to a different version based on a similar name.
 
 Mode, format, domain aptitude, Attacker profile (PA), Defender profile (PD) and permissions are separate dimensions. The historical Markdown-adapted category and the current minimum Markdown requirement have different contracts. Reading three formats in two domains does not establish equal practical aptitude in both.
 
 ## Publication and reservation
 
-Solutions, grading keys, reference programs, reserved variants and responses are excluded. They remain withheld until all candidates have finished and closure and disclosure are agreed. Public examples will not be presented as unseen variants for later participants.
+The public catalogue excludes solutions, grading keys, reference programs, reserved variants and original responses. Any further release requires a separate review. Examples already published count as known material for future editions.
 
-The complete technical library and definitive Q01–Q25 manifest remain pending. Before an attempt, fix complete originals, usage rights, question associations, timing and context capacity. Links and undeclared summaries do not replace missing contents.
+The table describes the public preparation material. The examination covered all twenty-five positions, Q01–Q25. The preparation manifest identifies its own files and does not list the contents of individual candidate records.
 
 See the [preparation package manifest](MANIFIESTO-CUADERNILLOS.json), [measurement specification](TELEMETRY-AND-MEASUREMENTS.md), [examination index](INDICE.md) and [Spanish catalogue](CUADERNILLOS.md).
 
