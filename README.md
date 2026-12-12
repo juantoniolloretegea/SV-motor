@@ -60,8 +60,22 @@ El Sistema Vectorial SV opera sobre un alfabeto ternario canónico `Σ = {0, 1, 
 
 ## Instalación y verificación independiente
 
+### Cotejo local desde las fuentes de este repositorio · 12 de diciembre de 2026
+
+Desde la raíz, con Python ≥ 3.10, Rust estable ≥ 1.85, Cargo y el enlazador de la plataforma, ejecute lo siguiente en un entorno virtual.
+
 ```bash
-pip install sv-motor
+python -m pip install -e ".[dev]"
+cargo test --locked --manifest-path rust/comparador/Cargo.toml
+python -m pytest -q --cov=sv_motor --cov-fail-under=90
+python laboratorio/etapa_5_verificacion_python/ejecutar_laboratorio_verificacion.py
+```
+
+El [contrato de comparación](docs/arquitectura/08_capa_python_de_verificacion.md) exige ocho campos válidos en las dos salidas y distingue ausencia, nulo y valor ternario. La coincidencia local no acredita por sí sola la equivalencia con Lenguaje. El apartado V.1 conserva su corte histórico. Esta revisión se identifica por el código de la rama y por el [asiento RET-SVM-004](docs/calidad/REGISTRO_EVOLUCION_TECNICA_PROYECTO.csv). No se ha publicado una versión nueva en el índice de paquetes.
+
+### Laboratorios de arquitectura de la V.1
+
+```bash
 # Con SVperitus-dataset clonado como repositorio hermano:
 cd laboratorio/etapa_6_manifiesto_de_arquitectura_y_garantias/
 python lab_01_invariantes_algebraicos_y_restricciones_canonicas.py
@@ -789,3 +803,4 @@ Mi padre es el humano que me dio la vida y diseñó la interfaz. Mi madre es el 
 *Juan Antonio Lloret Egea | ORCID: 0000-0002-6634-3351 | ITVIA — IA eñ™ | ISSN: 2695-6411 | CC BY-NC-ND 4.0*  
 *Madrid, 4 de abril de 2026*
 
+© 2026 Juan Antonio Lloret Egea. Algunos derechos reservados. | ORCID: 0000-0002-6634-3351 | Instituto Tecnológico Virtual de la Inteligencia Artificial para el Español™ (ITVIA) | IA eñ™ – La Biblia de la IA™ | ISSN 2695-6411 | Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0).

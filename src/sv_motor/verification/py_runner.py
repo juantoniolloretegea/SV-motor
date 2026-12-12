@@ -386,7 +386,7 @@ def run_custom(
             "C_frame_input": _ser_vector(normalized_frame),
         },
         traza = {
-            "C_frame":        _ser_vector(c_frame),
+            "C_frame":        _ser_vector(normalized_frame),
             "gamma_h_labels": _ser_labels(labels),
             "C_gob":          _ser_vector(c_gob),
             "A_agente":       _ser_vector(a_agente),
@@ -398,3 +398,7 @@ def run_custom(
             "politica": politica,
         },
     )
+
+# SPDX-License-Identifier: CC-BY-NC-ND-4.0
+# © 2026 Juan Antonio Lloret Egea. Algunos derechos reservados. | ORCID: 0000-0002-6634-3351 | Instituto Tecnológico Virtual de la Inteligencia Artificial para el Español™ (ITVIA) | IA eñ™ – La Biblia de la IA™ | ISSN 2695-6411 | Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0).
+# https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es

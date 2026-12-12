@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=68", "wheel", "setuptools-rust==1.12.0", "semantic-version==2.10.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -34,6 +34,15 @@ package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+"sv_motor.verification" = ["*.license"]
+
+[[tool.setuptools-rust.ext-modules]]
+target = "sv_motor.verification.sv_compare"
+path = "rust/comparador/Cargo.toml"
+binding = "Exec"
+cargo-manifest-args = ["--locked"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
